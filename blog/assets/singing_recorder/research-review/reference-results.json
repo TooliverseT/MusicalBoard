@@ -1,0 +1,30 @@
+{
+  "role": "Assigned-frequency calculation illustration; not a singer, audio analysis, browser test, or paper dataset.",
+  "source": "src/tools/pitch_plot.rs::cents_from_freq_f64",
+  "function_sha256": "4c2eda8bf69ab7f35a5d0a3a675ffb9fba67df8063e4fb4d4e81b889224f66c0",
+  "rustc": "rustc 1.98.1 (48a229cea 2026-09-01)",
+  "verification": "Extracted unchanged Rust function agrees with independent Python formulas within 1e-7 cents; no rounding-boundary cases.",
+  "results": [
+    {
+      "case_id": "correct_A4",
+      "target_hz": "440.000000000",
+      "produced_hz": "440.000000000",
+      "target_error_cents": "0.000000000",
+      "nearest_note_error_cents": "0.000000000"
+    },
+    {
+      "case_id": "wrong_B4",
+      "target_hz": "440.000000000",
+      "produced_hz": "493.883301256",
+      "target_error_cents": "200.000000000",
+      "nearest_note_error_cents": "0.000000000"
+    },
+    {
+      "case_id": "flat_A4",
+      "target_hz": "440.000000000",
+      "produced_hz": "432.441063360",
+      "target_error_cents": "-30.000000000",
+      "nearest_note_error_cents": "-30.000000000"
+    }
+  ]
+}

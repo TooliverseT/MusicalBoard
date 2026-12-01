@@ -1,0 +1,96 @@
+{
+  "checked_date": "2026-12-01",
+  "method": "HTTP GET with redirects; indexed title/DOI and available full text were checked. Hashes fingerprint responses, not training data.",
+  "resources": [
+    {
+      "url": "https://doi.org/10.1016/j.jvoice.2012.11.003",
+      "status": 200,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0892199712001956",
+      "content_type": "text/html;charset=UTF-8",
+      "response_sha256": "9041538882312c08bf2af73a2ec1e72f92b3a9c9b07366788446d36c02634f0d"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jvoice.2021.03.028",
+      "status": 200,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0892199721001235",
+      "content_type": "text/html;charset=UTF-8",
+      "response_sha256": "896c60601167e92f8423371025bfa4e688fd49a3597f36e69d5f8edc6b08fa48"
+    },
+    {
+      "url": "https://doi.org/10.3389/fpsyg.2021.684693",
+      "status": 200,
+      "final_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.684693/full",
+      "content_type": "text/html;charset=utf-8",
+      "response_sha256": "123723fc2ebf361d0f94baece82a50a7d590975f5e5ae93c4a57ad67cf86d5c4"
+    },
+    {
+      "url": "https://hal.science/hal-02446732/document",
+      "status": 200,
+      "final_url": "https://hal.science/hal-02446732/document",
+      "content_type": "application/pdf",
+      "response_sha256": "1dd06bbb92509a88aae5876227c59db1a90ed6b1cbc75daec488a75f98a39848"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8297736/",
+      "status": 200,
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8297736/",
+      "content_type": "text/html; charset=utf-8",
+      "response_sha256": "2eccbb6d03efdcb5c08ca8ea91865a51711661ca21850e04c01f06a195007c09"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34011458%20AND%20SRC%3AMED&format=json&resultType=core",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34011458%20AND%20SRC%3AMED&format=json&resultType=core",
+      "content_type": "application/json;charset=UTF-8",
+      "response_sha256": "682ab8a76c26d5a5efa7b3ec6feaf105140ebc1b0919ca495f8647ee29e5d1c7",
+      "bibliography": {
+        "id": "34011458",
+        "title": "Are You Your Own Best Judge? On the Self-Evaluation of Singing.",
+        "authorString": "Larrouy-Maestri P, Wang X, Vairo Nunes R, Poeppel D.",
+        "pubYear": "2023",
+        "firstPublicationDate": "2021-05-16",
+        "doi": "10.1016/j.jvoice.2021.03.028",
+        "pmcid": null
+      }
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A23280380%20AND%20SRC%3AMED&format=json&resultType=core",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A23280380%20AND%20SRC%3AMED&format=json&resultType=core",
+      "content_type": "application/json;charset=UTF-8",
+      "response_sha256": "d4eb9f38d374916aeace80ab98100b43c46a5892166ff0badd1b93be7785cc8f",
+      "bibliography": {
+        "id": "23280380",
+        "title": "The evaluation of singing voice accuracy: a comparison between subjective and objective methods.",
+        "authorString": "Larrouy-Maestri P, Lévêque Y, Schön D, Giovanni A, Morsomme D.",
+        "pubYear": "2013",
+        "firstPublicationDate": "2012-12-29",
+        "doi": "10.1016/j.jvoice.2012.11.003",
+        "pmcid": null
+      }
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34305739%20AND%20SRC%3AMED&format=json&resultType=core",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34305739%20AND%20SRC%3AMED&format=json&resultType=core",
+      "content_type": "application/json;charset=UTF-8",
+      "response_sha256": "7b083871f7b499b3e42787c0ecba5417112912f1ac85f07f192bcdb6bba9d0f3",
+      "bibliography": {
+        "id": "34305739",
+        "title": "Effects of Visual and Auditory Feedback in Violin and Singing Voice Pitch Matching Tasks.",
+        "authorString": "Blanco AD, Tassani S, Ramirez R.",
+        "pubYear": "2021",
+        "firstPublicationDate": "2021-07-08",
+        "doi": "10.3389/fpsyg.2021.684693",
+        "pmcid": "PMC8297736"
+      }
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8297736/fullTextXML",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8297736/fullTextXML",
+      "content_type": "application/xml",
+      "response_sha256": "cba9f15f7ec8d0c6aacdd68b149db55daf8e1210aec1c6f2c14ec52d7c3b04ce"
+    }
+  ]
+}
