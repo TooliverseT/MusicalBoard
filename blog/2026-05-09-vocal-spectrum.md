@@ -1,120 +1,80 @@
 ---
-title: "What Is the Vocal Spectrum — How to Read a Frequency Graph and Use It in Your Singing Practice"
+title: "Reading a Vocal Spectrum: Harmonics, Microphone Effects, and Limits"
 date: 09 May 2026
 tags: ["Vocal Spectrum"]
-excerpt: "A practical guide to reading the frequency-dB graph that a vocal spectrum analyzer displays — what harmonics and formants mean, and how to use the graph to work on chest-to-head voice transitions, sibilance, and more."
+excerpt: "Read a vocal frequency graph without confusing its strongest peak with pitch or its shape with vocal health. Compare harmonics, vowels, and microphone conditions, and understand the limits of the spectrum readouts."
+modified: 2026-12-04
 ---
 
-Relying on your ears alone to understand "where your voice is" while you sing has its limits. You can check your pitch with [Vocal Pitch Monitor](https://www.musicalboard.com/vocal-pitch-monitor/), but a pitch graph alone won't tell you what the harmonic structure of that note looks like, or which frequency range your energy is concentrated in. [Vocal Spectrum](https://www.musicalboard.com/audio-spectrum-analyzer/) is the tool that shows you what's happening on the inside. This article walks through what a spectrum actually is, how to read the graph, and some specific, practical ways to put it to use in your practice.
+A vocal spectrum shows how recorded signal energy is distributed over frequency. It can help you compare two sounds under similar conditions. **It cannot establish healthy technique, breath support, voice type, or the cause of a register transition.** [Vocal Spectrum](/audio-spectrum-analyzer/) analyzes microphone input or a loaded take locally in your browser. This guide explains what its graph can support and what still requires listening or individual assessment.
 
-## What the Spectrum Shows — "Sound Within Sound"
+## Fundamental frequency and harmonics
 
-When you sing a single note, what travels through the air isn't just one frequency. Alongside the fundamental pitch (F0), a series of overtones at integer multiples — 2×, 3×, 4×, and so on — ring out simultaneously. These are called **harmonics**.
+A periodic voiced sound has a fundamental frequency, F0, and harmonics near integer multiples of it. For an F0 of 131 Hz, those multiples are near 262, 393, and 524 Hz. Unvoiced consonants and background noise need not form that pattern.
 
-A tenor singing C3 has a fundamental near 131 Hz and harmonics near 262, 393, 524 Hz, and above. Their relative heights depend on vowel, voice, and microphone setup; the fundamental need not be the tallest bar. PEAK can identify a harmonic or noise instead of the note you intended to sing.
-
-A **spectrum analyzer** uses an algorithm called FFT (Fast Fourier Transform) to break this harmonic structure apart and plot it on a graph in real time. The horizontal axis shows frequency (Hz), and the vertical axis shows the energy level at each frequency (dBFS). As you sing, you can literally see which frequencies carry energy and how much.
+The fundamental need not be the strongest component. Vowels, vocal-tract resonances, the source signal, room sound, and microphone response all affect the recorded heights. A strong second or third harmonic is not evidence of poor support. Our [harmonic-bin experiment](/blog/2026-11-04-spectrum-harmonic-bin-alignment-test/) uses known synthetic harmonics to demonstrate how PEAK can move while the assigned F0 stays fixed.
 
 <p class="mb-blog-image">
-  <img src="/blog/assets/vocal_spectrum/vocal_spectrum.png" alt="Vocal spectrum graph — horizontal axis: frequency (Hz), vertical axis: dBFS, harmonic pattern shown as a bar graph">
+  <img src="/blog/assets/vocal_spectrum/vocal_spectrum.png" alt="Vocal spectrum showing frequency components as bars on a logarithmic axis">
 </p>
+<p align="center"><em>Bars represent frequency components of the recorded signal. Their relative heights vary; the tallest bar need not be the fundamental.</em></p>
 
-<p align="center">
-  <em>In a spectrum graph, the tallest bar on the far left is the fundamental. The progressively shorter bars to its right are the harmonics.</em>
-</p>
+FFT separates a short analysis window into frequency bins. Harmonics do not always fall exactly at bin centers, so a component can spread across adjacent bins. The graph's logarithmic axis also makes equal frequency differences occupy unequal horizontal distances. Irregular-looking spacing or shifting heights therefore cannot diagnose a technique problem.
 
-## Reading the Two Axes
+## Frequency and dBFS axes
 
-### The Horizontal Axis — Why Frequency Uses a Logarithmic Scale
+The horizontal axis is logarithmic: 100 to 200 Hz and 1,000 to 2,000 Hz each span an octave. The default selected range is 80 Hz to 16 kHz, subject to the available signal bandwidth. Min–Max lets you focus the display on another band.
 
-Most vocal spectrum tools display the horizontal axis on a **logarithmic scale**. It's intuitive enough that left = low and right = high, but the uneven spacing is there for a reason.
+The vertical scale is displayed in dBFS, relative to digital full scale. Negative values indicate lower digital magnitudes. This is not a calibrated sound-pressure measurement, and no single bar height defines a healthy voice. Moving closer to the microphone or changing input gain can alter levels without indicating a change in singing ability.
 
-Human hearing perceives frequency changes as **ratios**, not absolute Hz differences. Going from 100 Hz to 200 Hz sounds exactly like "one octave up" — and so does going from 1000 Hz to 2000 Hz. If the axis were divided into equal Hz intervals, the low-frequency range that matters most for vocal practice would get compressed into almost nothing. The log scale spreads out the lower and middle frequency ranges so they're actually readable.
+Spectrum floor controls which weak components remain visible and enter the statistics. A higher percentage lowers the cutoff, including weaker signal **and noise**; it does not improve the recording or separate voice from background sound. Keep it fixed when comparing takes.
 
-[Vocal Spectrum](https://www.musicalboard.com/audio-spectrum-analyzer/) shows a default range of 80 Hz to 16 kHz, with guide lines at 125 Hz, 250 Hz, 500 Hz, 1 kHz, 2 kHz, 4 kHz, and 8 kHz. When you're starting out, those lines are the easiest reference points to anchor yourself to.
+## Formants describe resonances, not a technique score
 
-### The Vertical Axis — dBFS, Where Higher Means Stronger
+Formants are vocal-tract resonances that shape the harmonic envelope. Changing a vowel can strengthen different harmonics even at the same pitch. A formant is not simply whichever individual FFT bar is tallest.
 
-The vertical axis is measured in **dBFS (decibels relative to full scale)**, where 0 is the maximum and values get weaker as you go down. A value such as −60 dBFS is low relative to digital full scale, but it is not a universal silence threshold.
+The [Stanford CCRMA singing-acoustics material](https://ccrma.stanford.edu/CCRMA/Courses/152/singing.html) discusses the singer's formant cluster, often around 2.5–3 kHz, in the context of trained singing and voice production. It is especially associated with certain classical singing practices; it is not a feature required of every singer, genre, pitch, or vowel. A visible peak in that band does not prove that you produced that cluster or identify your laryngeal position.
 
-A bar reaching near 0 means that frequency is carrying a lot of energy right now. A bar sitting low on the graph means that frequency is barely present in your voice. When a note feels quiet, you'll see the bars drop across the board — which makes sense.
+Use vowel changes to explore recorded spectral differences if comfortable. Do not try to raise a particular bar by lowering your larynx or changing your throat based on this display. These sources explain acoustics; they do not validate a MusicalBoard exercise for improving resonance or vocal health.
 
-## Key Things to Watch in a Vocal Spectrum
+## Register changes and consonants: compare before interpreting
 
-### Harmonic Pattern — Are the Bars Evenly Distributed?
+A register change can coincide with a change in spectral balance, but so can vowel, loudness, microphone distance, room reflection, and detection settings. If a pattern changes at a particular note, note the moment and listen again. The graph cannot identify a passaggio or explain why a transition feels difficult. A smooth pattern does not establish a smooth or healthy transition.
 
-In a well-supported sound, you'll generally see the bars decrease gradually and somewhat evenly from left to right — starting from the fundamental and stepping down with each successive harmonic. If one particular harmonic is jutting up way above the others, or if the spacing is erratic, it can be a sign that something in your technique is out of balance.
+Sibilant consonants such as “s” and “sh” often add high-frequency energy over a broad band. The exact band depends on the consonant, speaker, and recording chain; a fixed 5 kHz boundary is not a diagnostic rule. A high-frequency spike may also come from background noise or another source.
 
-Try sustaining a note and watching whether the bars hold their position without much movement. Stable phonation keeps the harmonic bars fairly steady. If you're tense or your voice is wavering, the bars will keep shifting around.
+If the recording sounds harsh, compare the same phrase with a small change in microphone angle or distance, keeping gain and display settings fixed. Listen to the originals and compare a silence segment. Lower bars alone do not establish better articulation: moving the microphone can lower voice and noise together.
 
-### Singer's Formant — Energy in the 2500–3000 Hz Range
+## What PEAK, LEVEL, CENTROID, and RMS mean here
 
-One of the most consistently observed features in trained singers is something called the **singer's formant**. According to the Stanford Center for Computer Research in Music and Acoustics (CCRMA), trained singers produce a pronounced energy peak at around **2500–3000 Hz** that persists regardless of vowel or pitch ([CCRMA Singing Acoustics](https://ccrma.stanford.edu/CCRMA/Courses/152/singing.html)). That peak is what gives a singing voice its "ring" and carrying power.
+- **PEAK** is the frequency label of the strongest eligible FFT bin in the selected band. It may identify a harmonic or noise rather than F0.
+- **LEVEL** is that bin's displayed dBFS level, not total loudness or calibrated SPL.
+- **CENTROID** is a magnitude-weighted frequency average of retained bins. It can describe a spectral shift under fixed settings; it does not rate voice quality.
+- **RMS** is the root mean square of retained FFT magnitudes inside Min–Max and above Spectrum floor, converted to dB. It is not waveform RMS, SPL, or LUFS.
 
-In practical terms, you can watch how the bars in the 2–3 kHz range respond when you change something on the same pitch, such as the vowel. CCRMA attributes the singer's formant to a lowered larynx and widened pharynx in trained singers, and the graph cannot tell you whether your own larynx or pharynx is doing that. There is also no "healthy" bar height: it depends on your microphone, distance, and gain. Use it to compare your own takes under the same setup, and ask a teacher before deliberately changing how you produce sound.
+Changing the range or floor changes the set of eligible bins and can change the numbers even for identical input. The [floor experiment](/blog/2026-11-27-spectrum-floor-rms-centroid-test/) reproduces that calculation. Bar, Line, and Circle are display choices over the same spectrum; they do not add independent measurements.
 
-### Chest-to-Head Voice Transition — Watching the Spectrum Shift
+## A controlled comparison you can make
 
-At the **passaggio** — the transition zone between chest voice and head voice — the way the vocal folds vibrate changes. Stanford's CCRMA describes light (head) voice as having fewer harmonics than chest voice, so the distribution of energy across the spectrum can shift around that point.
+This workflow is an editorial suggestion for inspecting a recording, not an established vocal-training method.
 
-A sudden change in the bars is easy to miss by ear alone, so a graph can be a useful second look. Treat it as a prompt to listen again, not a verdict: a bar can also jump because the vowel, loudness, or distance to the microphone changed, and a smooth-looking graph does not prove a smooth transition.
+1. Select an easy note and one vowel. Record a short original in empty Take A using [Singing Recorder](/singing-recorder/).
+2. Keep microphone position, input gain, and pitch similar. Record Take B with one change, such as another vowel.
+3. Keep Min–Max and Spectrum floor the same. On playback, place each take at the corresponding held segment; slots do not automatically align the same phrase.
+4. Listen first, then compare the distribution of components and the readouts. Write what changed in the recording, without assigning a health or technique verdict.
 
-Practicing the notes around your passaggio while watching the spectrum can be worthwhile if you hold vowel, loudness, and microphone distance steady. If the bar pattern lurches at the same note every time, mention it to a voice teacher; the spectrum alone cannot tell you why.
+Playback analysis follows the active take's timeline. If a pitch trace looks unusual too, inspect the original audio and check detection settings. Two displays changing together do not establish the root cause. Synthetic tests illustrate the analysis pipeline's behavior; they are not diagnoses of real voices.
 
-### Sibilance — Spikes in the High-Frequency Range
+## Choose the guide for your question
 
-Consonants like 's', 'z', and 'sh' generate sharp spikes in **frequencies above 5 kHz**. That's sibilance.
+- [PEAK, LEVEL, CENTROID, and RMS](/blog/2026-05-18-spectrum-peak-level-centroid-rms/) explains the calculations and peak-hold behavior.
+- [Bar, Line, and Circle](/blog/2026-05-22-spectrum-bar-line-circle-view/) explains display choices.
+- [Frequency Range and Sensitivity](/blog/2026-05-23-spectrum-frequency-range-sensitivity/) explains which components are included.
 
-If recordings of your voice sound harsh or piercing on those consonants, check the spectrum around 6–10 kHz to see how high those spikes are climbing. You can then experiment — pulling the mic back a little, angling it slightly off-axis, adjusting how you articulate the consonant — and use the spectrum to see whether the spikes come down.
-
-Persistent energy above 10 kHz may be sibilance, breath, microphone noise, or another sound. Listen to the same moment and compare with silence before changing microphone position. The graph alone does not identify the cause or indicate that your breath technique is wrong.
-
-## Practicing with Vocal Spectrum
-
-[Vocal Spectrum](https://www.musicalboard.com/audio-spectrum-analyzer/) starts showing you a real-time spectrum the moment you turn on the microphone. Nothing to install — and all audio processing happens locally on your device.
-
-Here's a quick rundown of what you'll see on screen:
-
-**Top panel readouts**
-- **PEAK**: The frequency (Hz) with the strongest energy within the displayed range
-- **LEVEL**: The energy level at that frequency (dBFS)
-- **CENTROID**: The "center of gravity" of the energy — higher values tend to correspond to a brighter sound, lower values to a darker one
-- **RMS**: The root mean square of retained FFT magnitudes inside Min–Max and above Spectrum floor; not waveform RMS, SPL, or LUFS
-
-**Graph styles**
-You can switch between Bar, Line, and Circle views. Bar is the most intuitive for looking at harmonic patterns. Line gives a smoother picture of the overall energy curve if that's what you're after.
-
-**Sensitivity slider**
-In a quiet room recording at low volume, cranking up the sensitivity helps weaker signals show up clearly. In a noisier environment, pulling it back reduces the background noise bars so the signal is easier to read.
-
-If you're running Singing Recorder at the same time, your recorded spectrum history syncs with the playback timeline. That means you can scrub back to any specific moment and review what the spectrum looked like right then.
-
-### A Short Practice Routine — Ways to Actually Use the Spectrum
-
-1. **Build a baseline**: Sustain a comfortable note and watch the spectrum. Get familiar with where your harmonic bars tend to sit and how tall they are.
-2. **Work the passaggio**: Slide from chest into head voice on a scale and watch whether the bar pattern jumps at the same note each time (keeping vowel and loudness constant). If it does, bring that note to a teacher.
-3. **Check your consonants**: Sing through a phrase and see how high the high-frequency spikes get on certain consonants. If sibilance looks severe, adjust your articulation or mic position and compare.
-4. **A/B compare**: Record the same phrase twice, then use the playback timeline in [Singing Recorder](https://www.musicalboard.com/singing-recorder/) to switch back and forth and compare the spectrums directly.
-
-## The Spectrum vs. Your Ears — Which One Do You Trust?
-
-The spectrum graph gives you numbers, but it doesn't define what "good" sounds like. There's no single correct spectral shape. Pop, musical theatre, and classical singing each call for different energy distributions — and even within genres, different songs have different tonal requirements.
-
-The most realistic way to use the spectrum is to **decide with your ears what you're aiming for first, then pay attention to what the spectrum looks like when you get there.** Once you have that, you can consciously try to reproduce that same pattern next time. The spectrum becomes a mirror — not to tell you what good is, but to tell you whether you're moving in that direction right now.
-
-If you want to check pitch accuracy alongside everything else, leaving [Vocal Pitch Monitor](https://www.musicalboard.com/vocal-pitch-monitor/) open next to the spectrum is useful. Seeing whether pitch instability and spectral turbulence coincide can help you figure out the root cause. And if you haven't done it yet, taking a [Vocal Range Test](https://www.musicalboard.com/vocal-range-test/) first is a good way to get your bearings before diving into spectral analysis.
-
-You don't need to analyze the spectrum every time you sing. But when something feels off on a particular note, or when your voice has changed and you can't figure out why, the graph can surface information that's genuinely hard to access by ear alone.
-
-## The four spectrum guides, and which question each answers
-
-- [How to Read PEAK, LEVEL, CENTROID, and RMS](/blog/2026-05-18-spectrum-peak-level-centroid-rms/) — Exact definitions of PEAK, LEVEL, CENTROID, and RMS, including how the sensitivity floor changes them.
-- [Bar, Line, and Circle Spectrum Views](/blog/2026-05-22-spectrum-bar-line-circle-view/) — Choosing between the Bar, Line, and Circle views.
-- [Frequency Range and Sensitivity](/blog/2026-05-23-spectrum-frequency-range-sensitivity/) — Choosing the Min–Max range and sensitivity for the question you are asking.
+Use the spectrum to describe the recorded signal under known settings, then use listening and the musical context to interpret that observation. Persistent vocal difficulties need an individual assessment; a spectral shape cannot resolve them.
 
 ## References
 
-- [Singing Voice Acoustics — CCRMA, Stanford University](https://ccrma.stanford.edu/CCRMA/Courses/152/singing.html)
-- [Finding the Ring: Understanding the Singer's Formant — The Choral Foundation](https://www.festivalsingers.org/vocal-health-blog/2025/11/18-formants)
-- [A Formant Range Profile for Singers — PMC/NIH](https://pmc.ncbi.nlm.nih.gov/articles/PMC5409887/)
-- [Web Audio API — MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
+- [Singing Voice Acoustics, Stanford CCRMA](https://ccrma.stanford.edu/CCRMA/Courses/152/singing.html) — acoustic background, not a browser-based technique assessment.
+- [Web Audio API, MDN](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) — browser audio processing.
+- [MusicalBoard harmonic-bin experiment](/blog/2026-11-04-spectrum-harmonic-bin-alignment-test/) and [floor/statistics experiment](/blog/2026-11-27-spectrum-floor-rms-centroid-test/) — reproducible synthetic calculations, with their limits documented.

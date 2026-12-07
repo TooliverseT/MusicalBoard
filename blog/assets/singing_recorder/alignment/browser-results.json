@@ -1,0 +1,472 @@
+{
+  "verified_on": "2026-12-04",
+  "browser": "145.0.7632.6",
+  "host": "Local release build",
+  "method": "Actual UI imports/settings and downloads. Passive canvas fillRect observation records the app's original alpha values; no calculation or audio is replaced. Native calculations are identified separately.",
+  "source_sha256": {
+    "src/main.rs": "6fe245e59b6444611937af23856ad7ffa770b7dbd9e830aa465d1f629f50ed73",
+    "src/tools/range_gauge.rs": "9afe50b8fe68b12bcdc3bf5d12ce6ab8c9edd43f6b2452402f7ce0aeaa07e49d",
+    "src/tools/pitch_controls.rs": "36967a197969e98fc0037215925857a47201e4327764281f47554e5cc28f8c25",
+    "src/tools/vocal_isolation/pipeline.rs": "69d56814b0e75dede0593281c86d8986d750bfee489577c0aea0994dac7af8a1",
+    "static/vocal-isolation/engine.js": "fd76064b9e55319d117f38042e1688e5cc4eaa6e463298c9e6468b7e4bf0e0e9",
+    "static/vocal-isolation/worker.js": "fbf2f06a620d87a3787c24db1439ec88f8890e6fe1077307c61be09ebf68abbc"
+  },
+  "cases": [
+    {
+      "slot": "A",
+      "seek_requested_s": 0.5,
+      "restored_position_s": 0.5022
+    },
+    {
+      "slot": "B",
+      "seek_requested_s": 2.5,
+      "restored_position_s": 2.5004
+    },
+    {
+      "slot": "A",
+      "seek_requested_s": null,
+      "restored_position_s": 0.5022
+    },
+    {
+      "slot": "B",
+      "seek_requested_s": null,
+      "restored_position_s": 2.5004
+    },
+    {
+      "slot": "C",
+      "seek_requested_s": 0.5,
+      "restored_position_s": 0.5
+    }
+  ],
+  "actual_media_playback_starts": [
+    {
+      "slot": "A",
+      "current_time_s": 0.5022,
+      "duration_s": 4.65
+    },
+    {
+      "slot": "B",
+      "current_time_s": 2.5004,
+      "duration_s": 6.65
+    }
+  ],
+  "playback_events": [
+    {
+      "currentTime": 0,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 0,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 0,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 4,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.5022,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.5004,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.5022,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.5004,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 4,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 4,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.5,
+      "duration": 4,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.5022,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.5022,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.5022,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.5022,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.5083,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.5083,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.5083,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.5083,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.51414,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.51414,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.532726,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.532726,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.557681,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.557681,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.582707,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.582707,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.607691,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.607691,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.632711,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.632711,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.65769,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.65769,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.6827,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.6827,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.707703,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.707703,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.732709,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.732709,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.757697,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.757697,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.782692,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0.782692,
+      "duration": 4.65
+    },
+    {
+      "currentTime": 0.804852,
+      "duration": 4.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 0,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.5004,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.5004,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.509142,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.509142,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.528087,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.528087,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.528087,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.528087,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.528087,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.528087,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.551024,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.551024,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.575937,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.575937,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.60095,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.60095,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.626008,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.626008,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.651,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.651,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.675986,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.675986,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.701037,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.701037,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.726033,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.726033,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.751036,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.751036,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.775998,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.775998,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.801021,
+      "duration": 6.65,
+      "isRecording": false
+    },
+    {
+      "currentTime": 2.801021,
+      "duration": 6.65
+    },
+    {
+      "currentTime": 2.825268,
+      "duration": 6.65,
+      "isRecording": false
+    }
+  ],
+  "decoded": [
+    {
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 205065
+    },
+    {
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 293265
+    },
+    {
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 176400
+    }
+  ]
+}

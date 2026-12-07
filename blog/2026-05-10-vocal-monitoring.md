@@ -1,131 +1,45 @@
 ---
-title: "Hearing Your Own Voice While Recording — How Vocal Monitoring Works, the Latency Problem, and Using It in the Browser"
+title: "Browser Vocal Monitoring: Headphones, Delay, and Playback"
 date: 10 May 2026
 tags: ["Singing Recorder"]
-excerpt: "A practical guide to why real-time vocal monitoring matters for singers, how latency throws off your timing, and how to use the monitoring feature in Singing Recorder safely — without a speaker in sight."
+excerpt: "Route the live microphone to headphones, distinguish monitoring from recorded playback, and assess delay on your own device without assuming a fixed latency or a singing benefit."
+modified: 2026-12-04
 ---
 
-Listening to your own voice through headphones while you record is called **vocal monitoring**. In a proper studio it's just standard practice, but when you're practicing on your own it's easy to not really know how it works or why you'd want it in the first place. This post walks through what monitoring actually does for your singing practice, why latency happens and what it costs you, and how to set it up safely in the browser using [Singing Recorder](https://www.musicalboard.com/singing-recorder/).
+**Monitoring** routes live microphone input to your output while capture is active. **Playback** plays a retained take afterward. In [Singing Recorder](/singing-recorder/), these have separate controls and volumes. Monitoring adds the microphone signal to the self-voice you already hear; it does not replace bone conduction or make the headphone signal a complete assessment of your singing.
 
-## Why Your Voice Sounds Different in Recordings
+## Set up a short check
 
-The voice you hear while you're singing and the voice the microphone picks up are not the same thing. Sound reaches your ears through two separate paths.
+1. Connect headphones, preferably wired if delay is a concern. Keep output low at first; a percentage is not a calibrated sound-pressure level.
+2. Choose an empty take slot, enable the microphone, and allow browser permission.
+3. Enable the monitor button and open its level slider. Increase only to a comfortable level.
+4. Speak or sing an easy short phrase. If the return sounds distracting or delayed, turn monitoring off and review playback instead.
 
-One is through the air — sound waves traveling outward and into your ear canal. The other is through bone conduction, where vibrations travel directly through your skull to the inner ear. That bone conduction path is why your own voice feels richer and fuller to you than it does to anyone else listening. The microphone only captures what's floating in the air, so when you play back a recording, your voice often sounds thinner or more nasal than you expected. That "wait, is that really me?" reaction is completely normal.
+The monitor preference and output level are stored locally when storage is available. If the mic is inactive, enabling the preference does not itself produce a live signal. A permission or audio-resume problem on mobile may require another user tap; behavior varies by browser.
 
-For practice, this has a real implication. If you're only going by what your ears tell you in the moment, you might be singing slightly flat and it'll feel perfectly natural. Small pitch drifts are easy to miss. Recording yourself or monitoring through headphones makes the difference obvious pretty fast.
+<p class="mb-blog-image"><img src="/blog/assets/singing_recorder/monitoring_latency.png" alt="Recorder controls including microphone, monitor, and separate volume controls"></p>
+<p align="center"><em>Use the monitor control for live input and the playback control for a retained take. This screenshot does not measure latency.</em></p>
 
-## When Vocal Monitoring Actually Helps
+## Delay is device-dependent
 
-Monitoring is a way to hear "what does my voice sound like right now" in real time. It's especially useful in these situations:
+The microphone-to-headphone path includes capture, buffering, browser processing, and output. Neither AudioContext `baseLatency` nor `outputLatency` alone measures that full round trip. **The site does not measure or promise 30 ms monitoring latency.** Bluetooth can add delay; wired headphones do not guarantee a particular value either.
 
-**Catching pitch drift early.** Headphone monitoring adds the microphone signal to your live self-voice; it does not remove bone conduction. It may help you hear drift, but delay or a distracting mix can make practice harder. Turn it off if it disrupts you, and use playback as a separate check.
+If a returned voice distracts your timing, use direct monitoring on an audio interface if available, or disable browser monitoring. The live pitch graph's requested 25 ms analysis interval is separate from the audio-monitoring path and is not a latency measurement.
 
-**Noticing breath noise.** Audible inhales, sibilance, and plosives can be louder in the recording than they feel while singing. With monitoring on, you can adjust your mic distance or angle on the spot rather than discovering the problem after the fact.
+## Prevent feedback and distinguish the signals
 
-**Legato connections.** Phrases that feel connected as you're singing them sometimes aren't. Monitoring gives you a real-time check on whether those joins are actually smooth.
+Use headphones for monitoring. With speakers, microphone pickup can form an escalating feedback loop. Monitoring off avoids that return path, but speakers can still bleed backing tracks, piano, or clicks into the saved microphone take. Headphones reduce this source of contamination; they do not remove room noise or guarantee isolation.
 
-**Timing check.** When you're practicing without accompaniment, it's harder to gauge your own rhythmic consistency. Pull up [Online Metronome](https://www.musicalboard.com/online-metronome/) alongside Singing Recorder, and you can hear the click and your voice together in the headphones — any drift stands out immediately.
+Live monitoring is useful for checking what the microphone picks up, including obvious plosives or unwanted room sound. It does not identify breath support, vocal health, or correct intonation automatically. If you adjust placement, compare the original recordings under the same settings rather than assuming a quieter graph means better technique.
 
-That said, monitoring isn't for everyone in every situation. Some singers find that hearing themselves in real time disrupts focus, or creates a feedback loop where you're constantly reacting to the sound instead of just singing. If that's you, recording without monitoring and listening back afterward is a completely valid approach.
+## Combine tools in the same page
 
-## What Latency Is and Why It Matters for Singing
+On the home dashboard, the Controller, Pitch Monitor, Piano, and other tools share the active microphone and take state. A separate browser tab has its own page state; it does not automatically share live history. Review a retained phrase using the progress bar or A↔B loop in the [recorder guide](/blog/2026-05-06-singing-recorder/).
 
-The most common complaint about monitoring is **latency** — the delay between a sound entering the microphone and you hearing it back through the headphones. Too much of it and monitoring becomes more hindrance than help.
-
-### Where the Delay Comes From
-
-The signal chain goes like this: microphone captures sound → analog-to-digital conversion → software processing → digital-to-analog conversion → headphone output. Each stage takes a little time. Add them all up and you get the **round-trip latency**.
-
-Browser monitoring delay depends on the input device, driver, OS, browser, and output device. AudioContext’s `baseLatency` and, where supported, `outputLatency` describe parts of that path; neither alone measures the entire microphone-to-headphone round trip. MusicalBoard does not measure a fixed 30 ms monitoring delay. Test with your actual headphones and interface before using monitoring for timing practice.
-
-### How Monitoring Delay Can Affect Practice
-
-A delay of tens of milliseconds can be noticeable while singing, but tolerance varies by singer and task. A direct-monitoring audio interface can reduce the monitoring path compared with browser routing. If you hear a distracting echo or your timing changes, use direct monitoring if available or turn browser monitoring off and review the recording afterward.
-
-The reason it matters is that your brain predicts when it will hear your own voice and continuously compares that prediction against the actual incoming signal. When the timing is off, your sense of rhythm gets destabilized — particularly on fast passages or phrases where precise consonant timing is important.
-
-Try browser monitoring first on a short, easy phrase at low volume. If the returned voice distracts you, turn monitoring down or off, even for a slow line. Wired headphones avoid the extra delay common with Bluetooth, but do not guarantee a particular round-trip time.
-
-<p class="mb-blog-image">
-  <img src="/blog/assets/singing_recorder/monitoring_latency.png" alt="Singing Recorder control bar showing mic, monitor, monitor volume, playback, upload, download, and delete buttons">
-</p>
-
-<p align="center">
-  <em>Left to right: microphone, monitor on/off, monitor volume, play/pause, volume, delete</em>
-</p>
-
-## Why You Should Never Monitor Through Speakers
-
-If monitoring is active and you're using speakers instead of headphones, you'll get a **feedback loop**. The microphone picks up the sound coming out of the speakers, amplifies it, sends it back out, and the microphone picks it up again — that familiar howling squeal. It builds fast.
-
-**Monitoring must be used with headphones.** Wired earbuds are the safest option. Start the headphone volume low — somewhere around 20–30% — and only bring it up to a comfortable listening level. If it's too loud, the monitoring signal pulls your attention away from actually singing. If headphones aren't practical in your current situation, just leave monitoring off and listen back after you're done.
-
-## Setting Up Monitoring in Singing Recorder
-
-The [Singing Recorder](https://www.musicalboard.com/singing-recorder/) control bar has two buttons related to monitoring:
-
-**Speaker icon (monitor on/off).** Click it and your microphone input routes directly to your headphones. Click again to turn it off. Your preference is saved even if the mic isn't active yet — the setting applies automatically once you start recording.
-
-**Volume slider icon (monitor output level).** The small icon next to the speaker opens a slider panel. Drag it anywhere from 0% to maximum; the percentage is shown alongside it. The value is saved in your browser's local storage, so it persists between sessions.
-
-Here's a straightforward setup sequence:
-
-1. Plug in headphones.
-2. Click the microphone icon to start recording. Allow the browser permission prompt if it appears.
-3. Click the speaker icon to enable monitoring.
-4. Open the volume slider and start around 20–30%, then adjust to a comfortable level.
-5. Sing, and pay attention to how your pitch and breathing actually sound. Lower the volume or turn it off if it's getting in the way.
-
-### Note for iOS/Safari Users
-
-On iOS in Safari, audio sometimes doesn't activate immediately after the page loads. If that happens, allow the microphone permission and then tap the mic button once more — that usually does it.
-
-## The Difference Between Monitoring and Playback
-
-These two things are easy to mix up. In Singing Recorder, "monitoring" and "playback" are distinct features:
-
-- **Monitoring:** Routes live microphone input to your headphones in real time. Only relevant while recording is active.
-- **Playback:** Plays back what was recorded after you've finished. The microphone is inactive during playback.
-
-Monitoring answers "how am I singing right now." Playback answers "how did I just sing." Both are useful for pitch checking, but at different moments. If you open [Vocal Pitch Monitor](https://www.musicalboard.com/vocal-pitch-monitor/) in another tab, you can see the pitch graph updating in real time while monitoring is on — ears and eyes at once.
-
-<p class="mb-blog-image">
-  <img src="/blog/assets/singing_recorder/singing_recorder_controls.png" alt="Singing Recorder control bar — mic, monitor, monitor volume, playback, upload, download, delete buttons">
-</p>
-
-<p align="center">
-  <em>Left to right: microphone, monitor on/off, monitor volume, play/pause, volume, delete</em>
-</p>
-
-## Is It Fine to Record Without Monitoring?
-
-Absolutely. Monitoring isn't a requirement. Here's when skipping it makes sense:
-
-- **Fast passages.** 30ms of delay can genuinely interfere with rhythmic feel on up-tempo material.
-- **No headphones, or inconvenient to wear them.** Don't try to monitor through speakers — feedback risk is real.
-- **You find yourself reacting to the sound instead of just singing.** Some people perform more naturally when they're not hearing themselves in real time. If monitoring is making things worse, it's not the right tool for you.
-- **Quick run-throughs.** If you just want to get through a section without overthinking, having monitoring on creates an extra layer of self-consciousness. Turn it off for those passes.
-
-On the other hand, monitoring is most useful for **slow melodic pitch checks, breath noise adjustment, and legato connection review**. If the 30ms delay isn't bothering you in the browser environment, leaving it on by default is a reasonable choice.
-
-## Using Monitoring Alongside Other MusicalBoard Tools
-
-The monitoring feature in [Singing Recorder](https://www.musicalboard.com/singing-recorder/) gets more useful when combined with other tools on the MusicalBoard dashboard:
-
-- **With Vocal Pitch Monitor:** Hear through headphones, watch the graph on screen. You'd be surprised how often something that feels on pitch shows up as drifting on the graph.
-- **After Vocal Range Test:** Use [Vocal Range Test](https://www.musicalboard.com/vocal-range-test/) to find where your voice is stable today, then practice within that range with monitoring on. It's a good way to avoid pushing into territory that's going to cause strain.
-- **With Vocal Spectrum:** [Vocal Spectrum](https://www.musicalboard.com/audio-spectrum-analyzer/) shows your harmonic content as bars. Around a chest-to-head transition the pattern may change (light voice has fewer harmonics than chest voice, per Stanford CCRMA), though vowel and loudness change it too. With monitoring running alongside it, you can hear the crossover while you look.
-- **After checking pitch on Virtual Piano:** Hit a reference note on [Virtual Piano](https://www.musicalboard.com/virtual-piano/), then run scales with monitoring active. It's a quick and pretty efficient way to drill pitch accuracy on a specific interval or range.
-
-Once you've finished a recording, you can drag the progress bar directly to any point to jump to a specific moment. If something sounded off around a particular bar, scrub to it, listen back, then flip monitoring on and sing through that section again. It's a tight loop for targeted pitch work.
-
-Monitoring can feel like a complicated concept at first, but it really comes down to one question: do you want to hear your voice while you're recording it, or after? Either way works. The fact that you can answer that question from a single browser tab is the practical point.
+For pitch, compare the trace with a named reference note. For spectrum, compare the same vowel, level, and microphone placement; a spectral change does not by itself locate a register transition. A detected RANGE is not a safe-range or strain test. Choose monitoring because the returned sound helps your current task, and use playback when it does not.
 
 ## References
 
-- [Web Audio API — MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
-- [AudioContext: baseLatency — MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/baseLatency)
-- [AudioContext: outputLatency — MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/outputLatency)
-- [Audio latency in browser-based DAWs — W3C/SMPTE Workshop (Soundtrap/Spotify)](https://www.w3.org/2021/03/media-production-workshop/talks/ulf-hammarqvist-audio-latency.html)
-- [How to Achieve Low Audio Latency While Recording — LedgerNote](https://ledgernote.com/columns/studio-recording/audio-latency/)
+- [AudioContext baseLatency](https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/baseLatency).
+- [AudioContext outputLatency](https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/outputLatency).
+- [Browser audio-production latency discussion, W3C workshop](https://www.w3.org/2021/03/media-production-workshop/talks/ulf-hammarqvist-audio-latency.html) — context, not a measurement of MusicalBoard.

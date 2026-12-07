@@ -3,6 +3,7 @@ title: "Recording a Vocal Take with a Backing Track in Your Browser — Cue, Pla
 date: 21 September 2026
 tags: ["Singing Recorder"]
 excerpt: "How to set a cue point for a backing track in Singing Recorder, start it automatically with Play under take, and choose between Voice only and Mix into take. Learn what to save, what to listen for, and how to practice a short phrase with accompaniment at home."
+modified: 2026-12-04
 ---
 
 You may feel perfectly in tune when you sing a phrase alone, then find that your entrance wobbles or your breathing shifts as soon as a backing track starts. That is why recording with accompaniment is less about making a finished cover and more about **checking where your voice sits inside the actual song**. In the **Takes and backing** panel of [MusicalBoard Singing Recorder](https://www.musicalboard.com/singing-recorder/), you can load a backing file from your device, choose its starting position, and have it play as you begin recording. This article explains how to make short vocal takes clearly and safely with **Load backing**, the cue gauge, **Play under take**, **Voice only**, and **Mix into take**.
@@ -18,7 +19,7 @@ The goal is not to sing louder than the backing track. For each take, it is enou
 - Whether an inhale interrupts the next phrase
 - Whether the sound becomes small or delayed just before a high note
 
-Limiting yourself to one listening target makes it much easier to change the next attempt immediately. For the basic workflow of recording a take, replaying a specific section, and comparing attempts, start with [Upload, Play Back, and Compare Vocal Takes in the Browser](https://www.musicalboard.com/blog/2026-05-18-upload-replay-compare-vocal-takes/).
+Limiting yourself to one listening target makes it much easier to change the next attempt immediately. For the basic workflow of recording a take, replaying a specific section, and comparing attempts, start with [Upload, Play Back, and Compare Vocal Takes in the Browser](https://www.musicalboard.com/blog/2026-09-25-takes-a-d-compare-vocal-sessions-browser/).
 
 ## Before you start: the backing file and headphones
 
@@ -55,17 +56,17 @@ The cue does not need to sit at the very beginning of the song. Leave a longer l
 
 Use **Play backing** when you only want to preview the accompaniment before recording. Turn **Play under take** off when you want the next take to contain only your voice without hearing the backing at record time. The distinction matters: “I heard the backing, so why did it not begin when I hit record?” usually happens when Play backing and Play under take are treated as the same control.
 
-For a short example, imagine a 96 BPM pop chorus where “I can’t…” begins on beat two of the first bar. Set the cue to beat one of the previous bar and turn on Play under take. In the first take, listen only for whether the lyric arrives after beat two. In the second, take your breath slightly earlier and listen only for whether the consonant meets the drum. Comparing the two turns a vague issue such as “the high note feels unstable” into a more useful practice task: “the first consonant arrives 80–120 ms late.”
+For a short example, imagine a 96 BPM pop chorus where “I can’t…” begins on beat two of the first bar. Set the cue to beat one of the previous bar and turn on Play under take. In the first take, listen only for whether the lyric arrives after beat two. In the second, take your breath slightly earlier and listen only for whether the consonant meets the drum. This is an illustrative listening task, not a measured performance. Write “the first consonant sounds behind the drum” unless you have independently aligned and measured the signals; these controls do not measure an 80–120 ms offset.
 
 ## Voice only and Mix into take — decide what you need to save
 
 Recording **while hearing** a backing track and putting that backing track **into the saved take** are different choices. Singing Recorder gives you two options.
 
-### Voice only: the default choice for practice and analysis
+### Voice only: exclude the digitally routed backing
 
-**Voice only** is the default. You hear the accompaniment through your headphones, but the saved take contains **only your voice**. This is usually the better choice when you want to check intonation, diction, breath, or rhythmic drift.
+**Voice only** is the default. You hear the accompaniment through your headphones, but the saved take excludes the digitally routed backing. The microphone can still capture room noise or backing bleed, so “Voice only” does not guarantee an isolated voice. This is usually the better choice when you want to check intonation, diction, breath, or rhythmic drift.
 
-With only the vocal saved, the backing cannot hide a late entrance on playback, and you can compare the vocal against another backing file or metronome later. Whether you choose Voice only or Mix into take, **Vocal Pitch Monitor**, **Vocal Spectrum**, and **Vocal Range Test** analyze only the voice entering through the microphone. Mixing the backing into a take does not make the pitch graph mistake the accompaniment for your vocal.
+With only the vocal saved, the backing cannot hide a late entrance on playback, and you can compare the vocal against another backing file or metronome later. Whether you choose Voice only or Mix into take, **Vocal Pitch Monitor**, **Vocal Spectrum**, and **Vocal Range Test** analyze only the voice entering through the microphone. That describes the live microphone analysis path. A mixed take or imported mix analyzed afterward contains accompaniment, which can affect the estimated pitch. Speaker bleed can also affect live analysis.
 
 ### Mix into take: when you want to keep a quick demo
 
@@ -87,9 +88,9 @@ The loaded backing file, cue point, and playback or mix selections are stored wi
 
 Loading a file from your device for private practice is different from uploading or distributing a take that includes accompaniment. A file saved with Mix into take may contain the backing audio. The U.S. Copyright Office explains that a musical work and a sound recording can be separate rights, and that you should check the permissions or licences needed for your intended use of someone else's audio. See [What Musicians Should Know about Copyright](https://copyright.gov/engage/musicians/) for the underlying principles. Using a backing you made yourself, a track with a licence that expressly permits your use and sharing, or a file you have rights to is the simplest approach.
 
-## A 10-minute backing-track practice flow for one phrase
+## An optional 10-minute workflow example
 
-You do not need to record the whole song. Here is a 10-minute example based on the beginning of a chorus.
+You do not need to record the whole song. The timings and repetition counts below are workflow examples, not evidence-based training doses or guarantees of improvement.
 
 **0–2 minutes — Check the file and cue:** Open Takes and backing and load the accompaniment. Set the gauge one bar before the first lyric, then listen twice with Play backing. Lower the backing first if it is too loud.
 
@@ -110,7 +111,7 @@ Backing tracks do not produce a right answer in one attempt. Sing twice from the
 ## Further reading
 
 - [Using Singing Recorder](https://www.musicalboard.com/blog/2026-05-06-singing-recorder/)
-- [Upload, Play Back, and Compare Vocal Takes in the Browser](https://www.musicalboard.com/blog/2026-05-18-upload-replay-compare-vocal-takes/)
+- [Upload, Play Back, and Compare Vocal Takes in the Browser](https://www.musicalboard.com/blog/2026-09-25-takes-a-d-compare-vocal-sessions-browser/)
 - [Hearing Your Own Voice While Recording](https://www.musicalboard.com/blog/2026-05-10-vocal-monitoring/)
 - [What Musicians Should Know about Copyright — U.S. Copyright Office](https://copyright.gov/engage/musicians/)
 

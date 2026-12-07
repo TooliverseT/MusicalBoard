@@ -3,6 +3,7 @@ title: "Does Self-Recording Improve Singing Accuracy? What Three Studies Actuall
 date: 1 December 2026
 tags: ["Singing Recorder", "Vocal Pitch Monitor"]
 excerpt: "Recording your singing gives you something to review, but does listening back improve pitch accuracy? Compare three studies on self-evaluation and pitch feedback, reproduce the difference between target-note and nearest-note errors, and try a focused take-comparison routine."
+modified: 2026-12-04
 ---
 
 **Recording your singing gives you evidence to review. Listening back alone does not establish that your pitch accuracy will improve.** Three studies help explain what to listen for, when visual feedback can help, and why a reassuring pitch readout may still describe the wrong note.
@@ -95,7 +96,7 @@ Keep the listening question alongside any numbers. “B scored better” is less
 
 Keep microphone distance, vowel, and backing conditions similar. Use the original voice recording when evaluating your performance; a file corrected with Auto-Tune cannot establish an improvement in unprocessed singing. Quiet sections may be excluded from analysis, making the remaining percentage look better. The [quiet-input pitch-trace experiment](/blog/2026-10-28-quiet-pitch-detection-level-ladder-test/) explains that limitation, while the [take-comparison guide](/blog/2026-09-25-takes-a-d-compare-vocal-sessions-browser/) covers listening to matching sections in more detail.
 
-Download recordings you want to keep. Browser take storage does not provide permanent archival storage or synchronization between devices. Selecting empty slots preserves your comparison reference; pay attention to overwrite confirmation when recording into an occupied slot.
+Download recordings you want to keep. Browser take storage does not provide permanent archival storage or synchronization between devices. Selecting empty slots preserves your comparison reference; recording or importing into an occupied selected slot can replace it.
 
 ## Use the recording to leave a question for the next attempt
 

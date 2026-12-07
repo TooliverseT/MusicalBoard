@@ -1,0 +1,35 @@
+{
+  "role": "One synthetic input, reused for every settings condition",
+  "file": {
+    "file": "same-input.wav",
+    "sample_rate": 44100,
+    "duration_s": 5.98,
+    "sha256": "2f54c72fa88ff4b64937eb56f1cede61e3f02c64498fed53f779da8a7001fbc7",
+    "events": [
+      {
+        "midi": 60,
+        "offset_cents": 0,
+        "start_s": 0.25,
+        "end_s": 1.45
+      },
+      {
+        "midi": 64,
+        "offset_cents": 35,
+        "start_s": 1.5699999999999998,
+        "end_s": 2.02
+      },
+      {
+        "midi": 67,
+        "offset_cents": 0,
+        "start_s": 2.1399999999999997,
+        "end_s": 5.14
+      },
+      {
+        "midi": 69,
+        "offset_cents": 45,
+        "start_s": 5.26,
+        "end_s": 5.609999999999999
+      }
+    ]
+  }
+}

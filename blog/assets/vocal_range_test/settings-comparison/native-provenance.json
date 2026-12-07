@@ -1,0 +1,35 @@
+{
+  "method": "Unchanged Rust detector and Range Map calculations compiled natively; upload 2048-sample windows, 1103-sample hop, 44100 Hz. Browser results are separate.",
+  "source_sha256": "fd15454961f1f61ee39a1da0046088010c2b4c68f00389af8891569131557895",
+  "rustc": "rustc 1.98.1 (48a229cea 2026-09-01)",
+  "conditions": [
+    {
+      "condition": "gate-0-wide",
+      "range_gate_percent": 0,
+      "low_midi": 48,
+      "high_midi": 72,
+      "csv": "gate-0-wide-native.csv"
+    },
+    {
+      "condition": "gate-50-wide",
+      "range_gate_percent": 50,
+      "low_midi": 48,
+      "high_midi": 72,
+      "csv": "gate-50-wide-native.csv"
+    },
+    {
+      "condition": "gate-100-wide",
+      "range_gate_percent": 100,
+      "low_midi": 48,
+      "high_midi": 72,
+      "csv": "gate-100-wide-native.csv"
+    },
+    {
+      "condition": "gate-50-narrow",
+      "range_gate_percent": 50,
+      "low_midi": 60,
+      "high_midi": 65,
+      "csv": "gate-50-narrow-native.csv"
+    }
+  ]
+}

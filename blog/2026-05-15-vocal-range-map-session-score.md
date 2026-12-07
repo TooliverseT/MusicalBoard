@@ -1,187 +1,100 @@
 ---
-title: "What Is a Vocal Range Map? — How to Read Session SCORE, LIVE, RANGE, and VOICE"
+title: "Vocal Range Map: SCORE, LIVE, RANGE, VOICE, Accuracy, and Coverage"
 date: 15 May 2026
 tags: ["Vocal Range Test"]
-excerpt: "What the chromatic heatmap and the four indicators — SCORE, LIVE, RANGE, and VOICE — in Vocal Range Test actually mean, and how to turn that data into real practice gains."
+excerpt: "Compare actual browser maps from one downloadable WAV at four settings. See how Range gate and Low–High change accepted evidence, SCORE, RANGE, and relative Coverage without changing the audio."
+modified: 2026-12-04
 ---
 
-Open [Vocal Range Test](https://www.musicalboard.com/vocal-range-test/), turn on your microphone, and the chromatic strip begins filling with color while four numbers — SCORE, LIVE, RANGE, and VOICE — update in the upper right. At first glance it can be hard to tell what any of it means. This article explains exactly what each indicator measures, how to interpret the heatmap colors, and how to connect all that data to your actual practice.
+[Vocal Range Test](/vocal-range-test/) summarizes accepted detected pitches in a chromatic strip and four readouts. The reference is the nearest equal-tempered note, not the intended melody. **An accurately centered wrong note can look green and score highly.** This guide combines the readout and Accuracy/Coverage explanations so the definitions stay together.
 
-## What Is a Vocal Range Map?
+## What enters the map
 
-A vocal range map is a tool that **visualizes pitch accuracy and occurrence frequency for each note** during a singing session. Arranged like piano keys from low to high in semitone steps, the chromatic strip uses color to show how accurately you sang each note.
+The map reads stored pitch history from the shared analyzer. Its live path uses waveform autocorrelation, not the Auto-Tune tool's YIN estimator. Frames must pass signal and sustained-voicing checks and map inside Low–High. Some short or weak events may fail those checks even if you hear them in the original recording.
 
-The key insight is that instead of simply telling you "your range spans this many octaves," it lets you see **which individual notes are on pitch and which are unstable** — note by note. That is what separates a vocal range map from an ordinary pitch monitor.
+Range Map **Sensitivity** changes the interpretation of existing history. It is stored separately from Pitch gate and does not change microphone gain or rewrite the captured audio. The heatmap, RANGE, and LIVE use different gates; a faint cell can appear without extending RANGE.
 
-### What Is the Chromatic Strip?
+## SCORE: mean accepted-frame score
 
-"Chromatic" means "constructed in semitone steps." The strip is a horizontal band in which the twelve pitches of one octave — C, C#, D, D#, E, F, F#, G, G#, A, A#, B — repeat across multiple octaves. Vocal Range Test's chromatic strip spans the wide range that the human voice can reach.
+For each accepted frame, the detected frequency is compared with its nearest equal-tempered note in A4 = 440 Hz tuning. Absolute cents error is passed through the Accuracy scoring curve: it gives 100 up to 12 cents, then declines through the curve's breakpoints. SCORE averages the accepted frame scores, from 0 to 100.
 
-Each cell in the strip represents one semitone. When you sing a note, that cell fills with color.
+SCORE is not the percentage of correct song notes. It does not add a bonus for range width, evaluate coverage as a separate achievement, or measure rhythm, breath support, or voice quality. Changing the accepted frames can change the mean. At the same intended A4 target, centered B4 can get full nearest-note credit. See the [target-versus-nearest-note example](/blog/2026-12-01-self-recording-singing-accuracy-research/).
 
-## How to Read the Four Indicators
+## LIVE: current nearest-note reading
 
-### SCORE — Overall Session Pitch Accuracy
+LIVE uses a more forgiving curve than SCORE and the Accuracy colors. During playback it follows the playhead; it does not rebuild the accumulated heatmap one frame at a time. High LIVE indicates proximity to a nearby tempered note, not identification of the intended note. Deliberate slides and vibrato need musical context; maximizing LIVE is not a universal goal.
 
-SCORE is the **mean 0–100 score of accepted pitch frames**, measured against the **nearest equal-tempered note**. Frames must pass the heatmap’s signal and sustained-voicing checks, and their mapped notes must be inside Low–High. It is not a score against an uploaded song, a score, or the note currently played by Vocal Scales.
+## RANGE: filtered sustained span
 
-A score closer to 100 means the accepted frames are close to equal-tempered note centers. A clean C#4 can score 100 even when the exercise called for C4. More samples can make the average less sensitive to one moment, but a longer recording does not automatically make it an assessment of musical accuracy, rhythm, breath support, or vocal technique.
+RANGE shows the lowest and highest sustained notes that pass its stricter checks, including signal strength, continuous voicing, accumulated time, nearest-note score, and edge cleanup. It is not every transient frequency that entered the microphone. A forced note can still pass the gates: comfort is not measured.
 
-**Practical interpretation:**
-- Use the score to compare the **same exercise under the same conditions**, not as a universal ability grade.
-- Listen and verify the intended notes against a piano or score before calling a high score “correct.”
-- Check the per-note colors and recording: one session average can hide a difficult note.
-- If the result changes after adjusting Low–High or Pitch gate, compare again with matching settings.
+Use your original recording and how the task felt to describe usable range. Tessitura cannot be derived by trimming a fixed number of notes from these endpoints, and a short map cannot measure endurance through a whole song. See [comfortable range mapping](/blog/2026-05-02-vocal-range/).
 
-Record SCORE together with the exercise, range, gate setting, and microphone setup. The number can help track nearest-note centering under comparable conditions; it cannot tell whether you selected the correct notes in a song.
+## VOICE: largest overlap with reference bands
 
-<p class="mb-blog-image">
-  <img src="/blog/assets/vocal_range_test/vocal_range_test_indicators.png" alt="Vocal Range Test SCORE, LIVE, RANGE, and VOICE indicator display area">
-</p>
+VOICE compares RANGE with six fixed bands and selects the largest semitone overlap; ties follow the first matching entry in the list. It is a range-based hint, not a fach, gender, or choir-part assessment. A short exercise can produce a different label from a broader session without any classification change in your voice. See [voice types and the hint](/blog/2026-05-30-soprano-alto-tenor-bass-from-range-map/).
 
-<p align="center">
-  <em>The four indicators in the upper right: SCORE (session-wide average), LIVE (current real-time), RANGE (detected pitch range), VOICE (estimated voice type).</em>
-</p>
+<p class="mb-blog-image"><img src="/blog/assets/vocal_range_test/vocal_range_test_indicators.png" alt="SCORE, LIVE, RANGE, and VOICE readouts"></p>
+<p align="center"><em>Mean accepted-frame score, current nearest-note reading, filtered sustained span, and reference-band hint describe different aspects of the same session.</em></p>
 
-### LIVE — Current Real-Time Pitch Status
+## Accuracy controls hue; Coverage controls opacity
 
-LIVE is a **current nearest-note score**, with display smoothing. Its curve is more forgiving than the curve used for SCORE and Accuracy colors, so the two readings are not interchangeable. It reports distance from a detected pitch to its nearest equal-tempered note; it does not know your intended target.
+Accuracy uses the **25th-percentile frame score** in each semitone column, or the minimum when fewer than four frame scores are present. It does not use SCORE's mean. Color bands are green at 70+, yellow at 58–69, orange at 46–57, and red at 45 or lower. Those bands belong to this app's curve, not a validated grading standard.
 
-A high LIVE value means the detected pitch is near an equal-tempered note center. It can remain high on the wrong note or during movement between centered notes, so use the reference sound and trace to judge the intended exercise.
+Coverage is the column's accepted-frame count divided by the largest count in the current window. It controls opacity, approximately 0.22 to 0.94. It is relative dwell evidence, not volume, a number of separate attempts, or proof of habitual preference across your repertoire.
 
-**How to use it:**
+| Toggles | What remains visible |
+|---|---|
+| Accuracy + Coverage | Score hue with relative opacity |
+| Accuracy only | Score hue with high fixed opacity |
+| Coverage only | Neutral hue with relative opacity |
+| Both off | Colored overlay hidden; available markers remain |
 
-Hold a reference note and compare its name with the detected note before interpreting LIVE. A low reading can reflect pitch movement, weak input, noise, or a detection error. A fluctuating reading does not diagnose insufficient breath support. Look at the recording and graph before choosing a vocal adjustment.
+<p class="mb-blog-image"><img src="/blog/assets/vocal_range_test/vocal_range_heatmap.png" alt="Chromatic map with different hues and opacity"></p>
+<p align="center"><em>Hue summarizes nearest-note scores; opacity reflects relative accepted-frame counts. Empty cells mean no qualifying data, not that you cannot sing those notes.</em></p>
 
-When using vibrato, periodic rises and falls in LIVE are normal. The vibrato center — its pitch center — should sit on the target note so that the average LIVE value stays high.
+## Four combinations, four observations
 
-### RANGE — Lowest to Highest Note Detected in the Session
+High coverage and favorable color mean many accepted frames and a favorable lower-quartile score in this exercise. Low coverage and favorable color mean fewer frames with that score; they do not establish latent potential. High coverage and red mean many accepted frames with a lower score, which deserves an audio/detector check. Low coverage and red provide limited evidence; they do not prove a difficult register caused avoidance.
 
-RANGE shows the **lowest and highest sustained notes that pass the range checks**. Those checks include signal strength, nearest-note score, continuous voicing, accumulated time, and edge cleanup. “C3 ~ A4” is the accepted span for this session, not every transient pitch heard by the microphone.
+<p class="mb-blog-image"><img src="/blog/assets/vocal_range_test/heatmap_problem_note.png" alt="Example map with one column colored differently from surrounding notes"></p>
+<p align="center"><em>A contrasting column is a place to inspect the original and pitch trace. It does not prescribe repetitions or identify a physiological fault.</em></p>
 
-Beyond simply measuring your range, logging RANGE after each session lets you track how your range shifts over time. Comparing RANGE on good voice days versus difficult ones also helps you understand your voice's variability.
+## One input, four settings: actual browser results
 
-**Important caveat:**
+Download [the single comparison WAV](/blog/assets/vocal_range_test/settings-comparison/same-input.wav) and import it once. It is a **generated tone sequence, not a singer**: C4 for 1.2 s, E4 +35 cents for 0.45 s, G4 for 3 s, and A4 +45 cents for 0.35 s, separated by short gaps. The final assigned tone does not produce a qualifying map column in these conditions; an audible event and accepted map evidence are different things.
 
-A brief squeak, slide, or weak frame may color the heatmap without moving RANGE. The range gates are stricter than the heatmap gates. Conversely, a forced note may still qualify if it sustains and passes them: the tool cannot judge comfort. Treat RANGE as an observed, filtered span, not proof of usable vocal limits.
+<audio controls preload="none" aria-label="Single synthetic input reused across Range Map settings"><source src="/blog/assets/vocal_range_test/settings-comparison/same-input.wav" type="audio/wav"></audio>
 
-Your **tessitura** needs comfortable sustained singing and listening over several sessions. A solid green column only describes this session’s accepted frames; it cannot establish comfort, timbre, or endurance.
+Read the whole paused take, with Accuracy and Coverage on. Change **Range gate** (the Sensitivity control), then Low–High. Leave the recording untouched. These are actual Chromium/Linux observations from December 4, 2026:
 
-### VOICE — Estimated Voice Type
+| Range gate | Low–High | Displayed SCORE | Displayed RANGE | C4 Coverage | E4 Coverage | G4 Coverage |
+|---|---|---|---|---|---|---|
+| 0% | C3–C5 | 96 | E4–G4 | 39.2% | 15.0% | 100% |
+| 50% | C3–C5 | 96 | C4–G4 | 40.2% | 15.6% | 100% |
+| 100% | C3–C5 | 96 | C4–G4 | 40.2% | 15.6% | 100% |
+| 50% | C4–F4 | 90 | C4–E4 | 100% | 38.8% | Outside window |
 
-VOICE displays **the voice type estimated from the RANGE detected in the session** — classifications such as soprano, mezzo-soprano, alto, tenor, baritone, and bass.
+The Coverage percentages are **relative counts used to paint opacity**, not additional numeric readouts in the UI and not percentages of the exercise completed. We observed the app's original canvas alpha values and converted them using its `alpha = 0.22 + 0.72 × relative count` rule. The current Rust calculation independently matched the displayed SCORE, RANGE, and relative Coverage for each condition.
 
-**An important limitation:**
+<p class="mb-blog-image"><img src="/blog/assets/vocal_range_test/settings-comparison/gate-0-wide-browser.png" alt="Actual same-input browser map at Range gate zero with SCORE 96 and RANGE E4 to G4"></p>
+<p align="center"><em>At 0%, C4 paints a cell but does not extend the stricter sustained RANGE. A cell and a range endpoint use different acceptance checks.</em></p>
 
-Voice type classification is not determined by range alone. Traditional classical voice classification weighs range alongside timbre, the passaggio (the register break between chest and head voice), volume, and tessitura (the range where the voice is most comfortable). The VOICE indicator is a quick reference based solely on range data.
+<p class="mb-blog-image"><img src="/blog/assets/vocal_range_test/settings-comparison/gate-50-narrow-browser.png" alt="Actual same-input browser map narrowed to C4 through F4 with SCORE 90 and RANGE C4 to E4"></p>
+<p align="center"><em>The same retained audio, Range gate 50%, Low C4–High F4. Excluding G4 changes the average and the Coverage denominator; it adds no singing time to C4.</em></p>
 
-VOICE compares RANGE with six reference bands and chooses the largest semitone overlap. Ties go to the first matching band in the tool’s list. A limited exercise can produce a label different from your usual voice type without anything being wrong with your voice. Do not infer a specific classification change just from skipping high or low notes; a teacher is the right resource for an actual voice-type assessment.
+The first three rows round to the same SCORE even though acceptance and RANGE change. Raising a setting does not guarantee a visible score change. Narrowing the window removes the long, centered G4 segment from the average and makes C4 the busiest remaining column. Its Coverage rises to 100% because the denominator changed, not because anyone practiced it more. VOICE also changed from Baritone to Bass in the narrow view through the overlap rule; no person's voice was classified.
 
-## The Two Channels of the Heatmap — Accuracy and Frequency
+[Browser observations and original canvas ratios](/blog/assets/vocal_range_test/settings-comparison/browser-results.json), [input event times and SHA-256](/blog/assets/vocal_range_test/settings-comparison/inputs.json), [native calculation provenance](/blog/assets/vocal_range_test/settings-comparison/native-provenance.json), and [the narrow-condition frame counts](/blog/assets/vocal_range_test/settings-comparison/gate-50-narrow-native.csv) document the conditions. These results apply to this input and these settings. Use your original audio to check a change before interpreting it as a change in your singing.
 
-How each cell in the chromatic strip is colored and how intensely it fills can be read along two dimensions.
+## Keep conditions beside the numbers
 
-### Accuracy Channel
+Choose one short reference task and record the key, intended notes, Low–High, Pitch gate, Range Map Sensitivity, microphone position, and register used. If you compare another take, keep these conditions similar and listen to the original. A color or SCORE change supports only a change in accepted nearest-note evidence under those settings.
 
-Accuracy color summarizes each note’s **lower-quartile nearest-note score**: the lower 25% value, or the minimum when fewer than four samples are available. This makes rough moments more visible than a simple average would. SCORE uses the accepted-frame mean, so a high SCORE and a less favorable color can coexist.
-
-- **Green**: A favorable lower-quartile score near the nearest equal-tempered note, with no guarantee that it is the intended note.
-- **Yellow–Orange**: Slightly off. You are producing the note but landing a little flat or sharp.
-- **Red**: A low lower-quartile nearest-note score. Check the pitch trace and recording before deciding whether drift, noise, or a detection error caused it.
-
-### Frequency / Density Channel
-
-Coverage reflects **accepted frame count relative to the most-visited note** in the displayed map, shown by opacity. Darker means more samples relative to that session’s busiest note; it is not an absolute count or a taller bar. When Coverage is off, opacity is fixed. With Accuracy off, the columns use a neutral color.
-
-You need both dimensions together for the heatmap to be meaningful. Dark green means "sung often and accurately." Light green means "accurate but not sung much." Bright, intense red means "you hit this note often but intonation was consistently off" — a clear signal for targeted work.
-
-## Reading Colors on the Chromatic Strip — In Practice
-
-After a session, scan the full strip and note these patterns.
-
-**1. The darkest green zone = frequently detected, well-centered notes in this session**
-
-A dark green cluster is a starting point for review: you spent time there and the lower-quartile score was favorable. Confirm that those notes feel comfortable and sound right before using the cluster for song-key decisions. Repeating one note for a long time can darken it without making it your tessitura.
-
-**2. Yellow / orange zones = your next practice targets**
-
-The yellow and orange zones between green and red are "almost there but still unstable" notes. Focused work on these zones tends to convert them to green relatively quickly.
-
-**3. Red zones = limit notes or weak spots**
-
-Red cells deserve a listening check. They do not establish a physical range limit or diagnose a technical fault: noise, pitch-candidate errors, and brief off-center moments can affect the color. Work comfortably and compare repeated attempts with a reference.
-
-**4. Empty cells = notes not yet attempted**
-
-Empty cells mean no frames for that note passed the current checks. The note may be unattempted, too brief, too quiet, outside the chosen window, or not reliably detected; emptiness does not prove you cannot sing it.
-
-<p class="mb-blog-image">
-  <img src="/blog/assets/vocal_range_test/vocal_range_heatmap.png" alt="Vocal Range Test chromatic strip heatmap example — green, yellow, and red color zones">
-</p>
-
-<p align="center">
-  <em>Dark green = note sung often and accurately. Yellow / orange = slightly unstable. Red = significantly off pitch. Empty cells = no accepted frames for those notes.</em>
-</p>
-
-## Practical Application — Identifying Weak Notes and Setting Practice Priorities
-
-Once you have read the heatmap and the four indicators, it is time to connect them to your practice.
-
-### Step 1: List Your Weak Notes from the Heatmap
-
-Note down any notes showing heavy red or orange. If F#4, G4, and G#4 are orange, those are your currently unstable zone.
-
-### Step 2: Targeted Scale Drills
-
-Open [Vocal Scales](https://www.musicalboard.com/vocal-scales/) and choose a scale that includes your weak notes, then open [Vocal Pitch Monitor](https://www.musicalboard.com/vocal-pitch-monitor/) to watch real-time pitch as you practice. Observe where the pitch graph wavers around F#4, G4, and G#4, and adjust your breath, posture, and vowel shape accordingly.
-
-### Step 3: Drone Locking on a Specific Note
-
-Choose one of your weak notes and press it on [Virtual Piano](https://www.musicalboard.com/virtual-piano/) with Sustain enabled. Replay the finite sample when it fades. Match it with an "aah" or "ee" vowel and repeat. Keep Vocal Pitch Monitor open at the same time to confirm that your voice is landing on the intended reference note.
-
-### Step 4: Re-measure to Confirm the Change
-
-After focused practice, run Vocal Range Test again. You may see a previously orange cell turn green, or your SCORE climb. Seeing that change reinforces the value of your effort and sustains motivation.
-
-### Step 5: Range Extension Practice
-
-Review edge notes with the same settings over several sessions. A better color supports a claim about detected nearest-note alignment; usable range also requires comfortable, repeatable singing and a listening check. Do not force a note merely to fill the map.
-
-## Using It with a Metronome
-
-If you want to train pitch and rhythm simultaneously, keeping [Online Metronome](https://www.musicalboard.com/online-metronome/) open alongside is very useful. Sing scales containing your weak notes in time with the metronome click while Vocal Range Test fills in the heatmap for each note. Once intonation is stable at a slow tempo, gradually raise the BPM to practice maintaining the same accuracy at faster tempos.
-
-## Building a Habit of Logging Session Data
-
-Vocal Range Test's indicators persist only within the session. Refreshing the page resets them. If you want to track your own data over time, you need to record it manually.
-
-A simple approach is to log the following in a notebook or spreadsheet:
-
-- Date
-- SCORE value
-- RANGE (lowest to highest note)
-- Weak notes noticed today
-- Practice conditions (voice health, weather, whether you warmed up beforehand)
-
-Comparing this data over two-to-four-week periods makes visible the trend in your SCORE, shifts in your range, and the progress of specific weak notes improving. Seeing growth in numbers is a powerful motivator for keeping up consistent practice.
-
-## Practicing with MusicalBoard Vocal Range Test
-
-[Vocal Range Test](https://www.musicalboard.com/vocal-range-test/) requires only a microphone permission grant in your browser — no installation, no login. Here is how to run your first session:
-
-1. Allow the microphone and warm up for a few minutes (humming, lip trills, etc.).
-2. Start in your comfortable middle range, then explore slowly downward and then upward.
-3. Sustain each note for 2–3 seconds on an "aah" vowel and watch the heatmap fill in.
-4. When the session ends, note your SCORE, RANGE, and VOICE, then review the full heatmap.
-5. Identify your yellow and orange zones and plan your next practice session.
-
-Running Vocal Range Test regularly lets you move beyond a simple "my range is X octaves" answer to a systematic understanding of which notes are stable and which are not. That is the difference between repeating songs aimlessly and practicing with data.
+Takes may restore from local browser caching after refresh, so refresh does not necessarily leave an empty session. Download important audio; log observations separately if you need a long-term record. These calculations do not establish that repeated mapping improves singing or that a particular note requires 10–20 repetitions.
 
 ## References
 
-- [Voice type — Wikipedia](https://en.wikipedia.org/wiki/Voice_type)
-- [Tessitura — Wikipedia](https://en.wikipedia.org/wiki/Tessitura)
-- [Vocal range — Wikipedia](https://en.wikipedia.org/wiki/Vocal_range)
-- How to Find Your Vocal Range — School of Rock
-- [Pitch Detection Algorithm — Wikipedia](https://en.wikipedia.org/wiki/Pitch_detection_algorithm)
-- [Web Audio API — MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
+- [Intonation](https://en.wikipedia.org/wiki/Intonation_(music)) and [Tessitura](https://en.wikipedia.org/wiki/Tessitura) — terminology.
+- [Research and reference-note calculations](/blog/2026-12-01-self-recording-singing-accuracy-research/) — comparison limits.
+- Calculation basis checked against `src/tools/range_gauge.rs` and the shared analyzer on December 4, 2026; the curve and gates are implementation choices, not clinical or educational validation.

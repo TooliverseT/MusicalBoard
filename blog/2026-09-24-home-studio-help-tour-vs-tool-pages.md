@@ -2,7 +2,8 @@
 title: "Home Studio or Tool Page? — Using the MusicalBoard Help Tour and Sidebar"
 date: 24 September 2026
 tags: [MusicalBoard]
-excerpt: "When to use the MusicalBoard Home studio, the Help (?) tour beside Fullscreen, or a dedicated tool page from the sidebar. Separating multi-tool practice from learning one feature in depth reduces time spent searching the interface and makes the next practice action easier to choose."
+excerpt: "When to use the MusicalBoard Home studio, the Help (?) tour beside Fullscreen, or a dedicated tool page from the sidebar. Choose a workspace for shared tools or a focused page for one feature, and use Help to locate controls."
+modified: 2026-12-04
 ---
 
 When you first open MusicalBoard, it is normal to think, “There are a lot of tools here — where do I start?” Home places Vocal Pitch Monitor, Vocal Spectrum, Vocal Scales, Virtual Piano, Online Metronome, Vocal Range Test, and Singing Recorder in one workspace, while the sidebar opens a dedicated page for each tool. Neither route is inherently better. The right starting point depends on whether **today's task needs several tools working together or one tool explained in depth**. This article separates the Home studio, the **Help (?)** tour beside Fullscreen, and the sidebar's dedicated tool pages, then offers a way to simplify the workspace when arranging windows begins to consume the practice time itself.
@@ -53,7 +54,7 @@ Start with a dedicated page in these situations:
 - **The tool is new to you.** You want to understand what the bars and frequency axis in Vocal Spectrum show.
 - **You have one setting to solve.** You need to choose an input device, monitor volume, or export format in Singing Recorder.
 - **A term is blocking you.** You want to know what RANGE, SCORE, pitch cents, or BPM mean.
-- **You are analysing one specific problem.** You need time to read a spectrum or range map for an issue such as a thin sound on high notes.
+- **You are inspecting one specific signal or setting.** You need time to read a spectrum or range map for an issue such as a thin sound on high notes.
 
 For example, on the first day you use Vocal Scales, it is often easier to learn keys, patterns, and repeats from the [Vocal Scales](https://www.musicalboard.com/vocal-scales/) page. From the next day onward, put Pitch and Scales side by side on Home for actual practice. In other words, use a different screen for a **learning day** and a **repetition day**.
 
@@ -72,7 +73,7 @@ If a step is not useful right now, press Skip. Help is not a test; it is a safet
 
 ## When the screen becomes too busy: keep only three roles
 
-The Home studio is flexible, which can make it tempting to open every icon at first. When I first put pitch, spectrum, scales, piano, metronome, and range on one screen, I assumed more information would lead to better practice. Instead, I struggled to choose the next action. I was trying to watch the pitch trace, spectrum level, and metronome all at once, and was not really listening to any of them.
+The Home studio can show several displays at once. If that makes it difficult to choose what to inspect, try a smaller arrangement. This is a workflow suggestion, not a reported usability experiment.
 
 When that happens, do not spend more time making the windows tidy. Keep only three roles:
 
@@ -80,7 +81,7 @@ When that happens, do not spend more time making the windows tidy. Keep only thr
 - **One reference tool:** Vocal Scales, Virtual Piano, or Online Metronome
 - **One result tool:** Singing Recorder or Vocal Range Test
 
-For “the first note of the chorus is low,” Vocal Pitch Monitor, Virtual Piano, and Singing Recorder are enough. For “my final note shakes because of breath,” Vocal Spectrum, Online Metronome, and Singing Recorder may fit better. Closing the rest is not a step backward. It is how you narrow the next action.
+For “the first note of the chorus is low,” Vocal Pitch Monitor, Virtual Piano, and Singing Recorder are enough. For “inspect the recorded final note,” Vocal Spectrum, Online Metronome, and Singing Recorder may fit better. Closing the rest is not a step backward. It is how you narrow the next action.
 
 ### On mobile, use fewer tools and check them in sequence
 

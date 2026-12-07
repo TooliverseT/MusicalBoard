@@ -1,0 +1,35 @@
+{
+  "verified_on": "2026-12-04",
+  "browser": "145.0.7632.6",
+  "method": "Chromium/Linux; fresh context for each local import; visible Original menu download; full byte comparison; no microphone capture or quality test.",
+  "fixtures": [
+    {
+      "fixture": "source.wav",
+      "bytes": 288044,
+      "sha256": "4e0e688a45ea88e6bc9d87f74d2336c2b004cf337e28bac690d4cb8a6bf30e29",
+      "download_extension": ".wav",
+      "exact_byte_match": true
+    },
+    {
+      "fixture": "source.mp3",
+      "bytes": 24429,
+      "sha256": "736956a6cd591ffa9d984197c83075f4c96e5ddff38e33b4336906b77177c8e2",
+      "download_extension": ".mp3",
+      "exact_byte_match": true
+    },
+    {
+      "fixture": "source.m4a",
+      "bytes": 25910,
+      "sha256": "19ee93fe6e6d139a6f9b868efb7419523a830e2e314101a6cba7a87476773c5f",
+      "download_extension": ".m4a",
+      "exact_byte_match": true
+    },
+    {
+      "fixture": "source.webm",
+      "bytes": 27598,
+      "sha256": "40dd9ade4f479a2fbbf841edb94b17f85a798a657acf784a4aad7148e17d6117",
+      "download_extension": ".webm",
+      "exact_byte_match": true
+    }
+  ]
+}

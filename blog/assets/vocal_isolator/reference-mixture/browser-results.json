@@ -1,0 +1,30 @@
+{
+  "verified_on": "2026-12-04",
+  "browser": "145.0.7632.6",
+  "host": "Local release build",
+  "method": "Actual UI imports/settings and downloads. Passive canvas fillRect observation records the app's original alpha values; no calculation or audio is replaced. Native calculations are identified separately.",
+  "source_sha256": {
+    "src/main.rs": "6fe245e59b6444611937af23856ad7ffa770b7dbd9e830aa465d1f629f50ed73",
+    "src/tools/range_gauge.rs": "9afe50b8fe68b12bcdc3bf5d12ce6ab8c9edd43f6b2452402f7ce0aeaa07e49d",
+    "src/tools/pitch_controls.rs": "36967a197969e98fc0037215925857a47201e4327764281f47554e5cc28f8c25",
+    "src/tools/vocal_isolation/pipeline.rs": "69d56814b0e75dede0593281c86d8986d750bfee489577c0aea0994dac7af8a1",
+    "static/vocal-isolation/engine.js": "fd76064b9e55319d117f38042e1688e5cc4eaa6e463298c9e6468b7e4bf0e0e9",
+    "static/vocal-isolation/worker.js": "fbf2f06a620d87a3787c24db1439ec88f8890e6fe1077307c61be09ebf68abbc"
+  },
+  "input_sha256": "b07745689b3966f573f6ebb81d2fbb773e1558bdd4e00c20a949574de04ba252",
+  "output_sha256": "a66993cc51828b6f2ef8cea1c312657b28e1741257c74e124f8c4f6e56c84639",
+  "tool_text": "Mode\nSeparate vocal from mix\nReduce room noise\nVocal range\nAuto (estimate from the result)\nBass (E2\u2013E4)\nBaritone (A2\u2013A4)\nTenor (C3\u2013C5)\nAlto (F3\u2013F5)\nMezzo-soprano (A3\u2013A5)\nSoprano (C4\u2013C6)\nCustom\n\nSeparation estimates the lead vocal from a mixed song. Drums or reverb can still leak in on dense mixes. Pick the range of the singer in this file. It may not be your own range.\n\nProcess again\nSave Vocal as Take\nUse Instrumental as backing\nDownload Isolated\nDownload Instrumental\nFORMAT\nMP3\nWAV\nOGG\nM4A\n\nEstimated time: about 10 s. The estimate gets closer after the first run on this device.\n\n\u2713 Original (loaded)\nLoad Isolated\nLoad Instrumental\n\nSeparate vocal from mix \u00b7 Length 7.0 s \u00b7 Vocal level -12.4 dB \u00b7 Removed energy -0.3 dB\n\nDetected range: C4\u2013D#5\n\nmono mix \u2014 separation quality may be low\n\nRange\nAuto\nA0\nA#0\nB0\nC1\nC#1\nD1\nD#1\nE1\nF1\nF#1\nG1\nG#1\nA1\nA#1\nB1\nC2\nC#2\nD2\nD#2\nE2\nF2\nF#2\nG2\nG#2\nA2\nA#2\nB2\nC3\nC#3\nD3\nD#3\nE3\nF3\nF#3\nG3\nG#3\nA3\nA#3\nB3\nC4\nC#4\nD4\nD#4\nE4\nF4\nF#4\nG4\nG#4\nA4\nA#4\nB4\nC5\nC#5\nD5\nD#5\nE5\nF5\nF#5\nG5\nG#5\nA5\nA#5\nB5\nC6\nC#6\nD6\nD#6\nE6\nF6\nF#6\nG6\nG#6\nA6\nA#6\nB6\nC7\nC#7\nD7\nD#7\nE7\nF7\nF#7\nG7\nG#7\nA7\nA#7\nB7\nC8\n\u2013\nAuto\nA0\nA#0\nB0\nC1\nC#1\nD1\nD#1\nE1\nF1\nF#1\nG1\nG#1\nA1\nA#1\nB1\nC2\nC#2\nD2\nD#2\nE2\nF2\nF#2\nG2\nG#2\nA2\nA#2\nB2\nC3\nC#3\nD3\nD#3\nE3\nF3\nF#3\nG3\nG#3\nA3\nA#3\nB3\nC4\nC#4\nD4\nD#4\nE4\nF4\nF#4\nG4\nG#4\nA4\nA#4\nB4\nC5\nC#5\nD5\nD#5\nE5\nF5\nF#5\nG5\nG#5\nA5\nA#5\nB5\nC6\nC#6\nD6\nD#6\nE6\nF6\nF#6\nG6\nG#6\nA6\nA#6\nB6\nC7\nC#7\nD7\nD#7\nE7\nF7\nF#7\nG7\nG#7\nA7\nA#7\nB7\nC8\n\nPitch traced on the original (gray) and on the isolated file (pink). Click to move the playhead.\n\nOriginal\nIsolated\nPink band / ticks = gap between curves\nGold line = playhead (matches pitch monitor)",
+  "decoded": [
+    {
+      "sample_rate": 44100,
+      "channels": 2,
+      "frames": 308700
+    },
+    {
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 308700
+    }
+  ],
+  "mode": "Separate vocal from mix; default range; WAV from visible Download Isolated menu"
+}

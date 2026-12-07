@@ -1,0 +1,142 @@
+{
+  "verified_on": "2026-12-04",
+  "method": "Current Rust autocorrelation function, 2048-sample windows/1200 hop, desktop fixed upload gates; PCM16 WAVs read back from disk; main display selection reproduced, not browser measurements.",
+  "runner_sha256": "bfa488ed74f32aee1bd673671603eff347a74320abe823277eb840978dee4f3f",
+  "rows": [
+    {
+      "nominal_dbfs": -20,
+      "stored_slices": 119,
+      "visible": {
+        "0": 0,
+        "50": 119,
+        "100": 119
+      }
+    },
+    {
+      "nominal_dbfs": -26,
+      "stored_slices": 119,
+      "visible": {
+        "0": 0,
+        "50": 119,
+        "100": 119
+      }
+    },
+    {
+      "nominal_dbfs": -32,
+      "stored_slices": 119,
+      "visible": {
+        "0": 0,
+        "50": 119,
+        "100": 119
+      }
+    },
+    {
+      "nominal_dbfs": -38,
+      "stored_slices": 119,
+      "visible": {
+        "0": 0,
+        "50": 119,
+        "100": 119
+      }
+    },
+    {
+      "nominal_dbfs": -44,
+      "stored_slices": 119,
+      "visible": {
+        "0": 0,
+        "50": 119,
+        "100": 119
+      }
+    },
+    {
+      "nominal_dbfs": -50,
+      "stored_slices": 119,
+      "visible": {
+        "0": 0,
+        "50": 119,
+        "100": 119
+      }
+    },
+    {
+      "nominal_dbfs": -56,
+      "stored_slices": 119,
+      "visible": {
+        "0": 0,
+        "50": 119,
+        "100": 119
+      }
+    },
+    {
+      "nominal_dbfs": -60,
+      "stored_slices": 119,
+      "visible": {
+        "0": 0,
+        "50": 119,
+        "100": 119
+      }
+    },
+    {
+      "nominal_dbfs": -66,
+      "stored_slices": 119,
+      "visible": {
+        "0": 0,
+        "50": 119,
+        "100": 119
+      }
+    },
+    {
+      "nominal_dbfs": -72,
+      "stored_slices": 119,
+      "visible": {
+        "0": 0,
+        "50": 119,
+        "100": 119
+      }
+    },
+    {
+      "nominal_dbfs": -74,
+      "stored_slices": 119,
+      "visible": {
+        "0": 0,
+        "50": 119,
+        "100": 119
+      }
+    },
+    {
+      "nominal_dbfs": -75,
+      "stored_slices": 118,
+      "visible": {
+        "0": 0,
+        "50": 118,
+        "100": 118
+      }
+    },
+    {
+      "nominal_dbfs": -76,
+      "stored_slices": 117,
+      "visible": {
+        "0": 0,
+        "50": 117,
+        "100": 117
+      }
+    },
+    {
+      "nominal_dbfs": -77,
+      "stored_slices": 0,
+      "visible": {
+        "0": 0,
+        "50": 0,
+        "100": 0
+      }
+    }
+  ],
+  "rustc": "rustc 1.98.1 (48a229cea 2026-09-01)",
+  "wav_sha256": {
+    "-76.wav": "a73a14d8f3d4e26af9f380a613f49b877ea74593b0d447fb405a58576e51060e",
+    "-77.wav": "22d0b22ec96b5959896e290c545e40baa8c6266de3d37fc148790363ac75b2a9",
+    "-75.wav": "ea0bf12c6341dbe703b15ad2697575039a01aee5e181b458cf498662a7278de5",
+    "-72.wav": "5927d215d53317a48fe07d60cddc0f6ae2f178b01a9a436ebc6c846499541fd2",
+    "-74.wav": "cd5769a7c8f71186367194870be04d7da8ea69833d70bab93d434239481c2bb9",
+    "-66.wav": "038682573e8ff883ef9fa9dcdca62ed0a4fcc2c198e1a7c5524e0946d60bfa81"
+  }
+}

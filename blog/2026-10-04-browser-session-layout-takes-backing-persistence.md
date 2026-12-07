@@ -3,6 +3,7 @@ title: "What Survives a Refresh: MusicalBoard Layout, Takes, Backing Tracks, and
 date: 04 October 2026
 tags: ["MusicalBoard"]
 excerpt: "After a refresh on MusicalBoard, what keeps your layout, recording takes A–D, and loaded backing tracks? This article explains localStorage vs IndexedDB, the limits of the roughly 24-hour cache, and how to clear data yourself."
+modified: 2026-12-04
 ---
 
 Sometimes when you practice vocals at home and hit refresh, the window arrangement stays put and the take you just recorded or the backing track you loaded shows up again. That does not mean those files were uploaded to a MusicalBoard server. MusicalBoard keeps layout and some tool settings in the browser’s **localStorage**, and keeps recorded or uploaded audio plus backing files for a while in the same browser’s **IndexedDB**. Before you use [Singing Recorder](https://www.musicalboard.com/singing-recorder/), it helps to know what persists, when it disappears, and how to clear it yourself — so an accidental refresh mid-practice is less of a shock.
@@ -31,7 +32,7 @@ For example, you might warm up in the Tone Check layout on Monday and start ther
 
 A–D are **fixed slots**. Select an empty slot before recording or uploading another take; writing into a filled selected slot replaces that slot without moving the others. Local cache restoration can bring those slots back in the same browser, with a short analysis rebuild if needed. Each slot keeps its own playback position.
 
-The important point is that **the app does not permanently store the analysis graphs themselves; it rebuilds what you need from the audio and minimal metadata**. Refresh does not delete your takes, but you may wait briefly while analysis is prepared again. For how to compare takes A and B, see [practicing the same phrase with A/B playback in the browser](https://www.musicalboard.com/blog/2026-09-25-takes-a-d-compare-vocal-sessions-browser/).
+The important point is that **the app does not permanently store the analysis graphs themselves; it rebuilds what you need from the audio and minimal metadata**. Refresh can restore unexpired cached takes when storage is available, but restoration is not guaranteed. Analysis may need rebuilding. For how to compare takes A and B, see [practicing the same phrase with A/B playback in the browser](https://www.musicalboard.com/blog/2026-09-25-takes-a-d-compare-vocal-sessions-browser/).
 
 ### Backing files, start position, and mix choices
 

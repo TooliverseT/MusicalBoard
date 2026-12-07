@@ -1,185 +1,61 @@
 ---
-title: "Recording Your Voice in the Browser — A Step-by-Step Guide and What to Actually Listen For"
+title: "Singing Recorder: Record, Import, Replay, and Save an Original Take"
 date: 06 May 2026
 tags: ["Singing Recorder"]
-excerpt: "The fastest way to record yourself singing and play it back without installing anything. This guide covers mic setup, monitoring, upload analysis, playback and download — and more importantly, what to actually listen for when you review your takes."
+excerpt: "Use empty A–D slots, optional headphone monitoring, upload limits, playback navigation, and downloads. Preserve the original and choose one listening question without treating recording as guaranteed improvement."
+modified: 2026-12-04
 ---
 
-There's a good chance you've hit play on a recording of yourself and thought, "do I really sound like that?" That reaction makes total sense. When you're singing, the voice you hear is partly carried through bone conduction — vibrations traveling through your skull — which makes it sound fuller and richer than it actually is. A recording strips that away and gives you what everyone else hears. It's uncomfortable, but that honesty is exactly what makes it useful.
+[Singing Recorder](/singing-recorder/) records microphone audio and loads existing files for local playback and analysis. Start with an empty slot so you can keep a reference take. This guide covers capture and saving; the [A–D comparison guide](/blog/2026-09-25-takes-a-d-compare-vocal-sessions-browser/) explains a fair listening comparison.
 
-[Singing Recorder](https://www.musicalboard.com/singing-recorder/) lets you record, play back, and save audio files right in your browser — no app download needed. All the audio processing happens on your device; nothing gets uploaded to a server. This guide walks through how to set things up, how to actually use it, and what to listen for when you play back what you recorded.
+## Before capture
 
-## Before You Hit Record
+Use a quiet space and headphones if you enable monitoring or play backing. Choose a microphone position that gives a clear signal without plosive thumps or clipping; 15–20 cm is only a possible starting point, not a requirement for every microphone. Keep the position similar across comparison takes.
 
-### Why browser-based recording
+Your live voice includes airborne and bone-conducted sound. Playback is the microphone's recording, colored by its response, placement, room, and any device processing. It is comparison material, not an exact reconstruction of what every listener hears.
 
-If opening a DAW or wiring up external gear adds friction to your practice, that friction adds up. The main advantage of recording in a browser is that it removes all of that. Chrome, Firefox, Safari — open a tab, allow mic access, and you're going. That's it.
+<p class="mb-blog-image"><img src="/blog/assets/singing_recorder/browser_singing_environment.png" alt="Example browser recording setup with headphones and microphone distance"></p>
+<p align="center"><em>Use this as a setup example. Check the recorded level and sound on your own microphone.</em></p>
 
-Singing Recorder's audio engine is built on [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) and [MediaRecorder API](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder) — both standard browser technologies. Everything runs locally on your device, which means even if your internet connection drops mid-session, the recording keeps going.
+## Record into an empty slot
 
-### Mic and environment checklist
+1. Open **Takes and backing** and select an empty A–D slot. Recording or uploading into an occupied selected slot asks for overwrite confirmation; the other slots do not shift.
+2. Press the microphone icon and allow access. Capture starts without waiting for you to sing; the take stops automatically at 10 minutes.
+3. If useful, enable headphone monitoring and start its level low. Browser monitoring has device-dependent delay; leave it off if it distracts you. See [monitoring and latency](/blog/2026-05-10-vocal-monitoring/).
+4. Press the mic control again to stop. Name the take and play it back before beginning another recording.
 
-You don't need an expensive condenser mic. A laptop's built-in microphone or the inline mic on a pair of earbuds is more than enough for practice purposes. That said, a few things are worth checking before you start.
+If permission or audio startup fails, check the browser's site permission and input device, then retry from a user gesture. Browser support and device behavior vary; this guide does not promise identical recording formats or delay on every platform.
 
-**Use headphones.** When the monitoring feature is on (which lets you hear your own voice in real time), speakers will cause feedback — the mic picks up what the speakers put out, and you get that awful howling loop. Wired earbuds are the safest option. If you don't have any, either keep the monitoring volume very low or just skip monitoring altogether and listen back after.
+## Import a file
 
-**Environment matters more than gear.** AC units, refrigerator hum, traffic outside — microphones pick up more of that ambient noise than you'd expect. Play back a recording and you'll often hear the background louder than you anticipated. You don't need a soundproofed room, just the quietest space available to you.
+Select an empty slot, then choose Upload. The limits are 10 minutes and 50 MiB (shown as 50 MB in the interface). Decoding depends on browser codec support. A filename extension alone does not establish decodability; converting an unsupported source to WAV or MP3 can be a troubleshooting step. Upload here means loading a local file into the browser, not submitting a take to our servers.
 
-**Keep your mouth about 15–20cm from the mic.** Too close and plosives (p, b sounds) turn into a blunt thud of air. Too far and the signal gets thin, which also hurts pitch detection accuracy if you're using the pitch monitor alongside this.
+Analysis is estimated from the audio. A mixed recording can track accompaniment rather than your voice, and an isolated vocal can contain residual instruments. Listen to the original and check the [mixed-vocal detection guide](/blog/2026-10-09-why-pitch-jumps-on-a-mixed-vocal/) if the trace is implausible.
 
-<p class="mb-blog-image">
-  <img src="/blog/assets/singing_recorder/browser_singing_environment.png" alt="Singing in front of a laptop with Singing Recorder open in the browser — showing appropriate mic distance">
-</p>
+## Navigate playback and repeat a section
 
-<p align="center">
-  <em>Quiet space, headphones, reasonable mic distance — these three things are the foundation of a usable recording.</em>
-</p>
+Play/pause resumes from the current playhead. The transport can jump to start or skip ±10 seconds. Click or drag the progress bar to seek; hovering reveals a waveform minimap. For a section loop, enable **A↔B**, set markers on the pinned minimap, and playback returns from B to A. While looping, use the minimap for scrubbing and marker changes.
 
-## Using Singing Recorder: Step by Step
+<p class="mb-blog-image"><img src="/blog/assets/singing_recorder/singing_recorder_controls.png" alt="Earlier Singing Recorder control strip"></p>
+<p align="center"><em>The control strip groups capture, monitoring, playback, and file actions. Current takes are selected separately in Takes and backing.</em></p>
 
-### Step 1 — Turn on the mic
+A timestamp helps locate a phrase, but precise on-screen time does not establish sample-accurate listening or detector accuracy. An independently started metronome is not automatically aligned with an imported recording. Use the original/backing reference for timing comparisons rather than assigning an entry error from two unrelated starts.
 
-Click the microphone icon in the control bar at the top of the page. Your browser will ask for mic permission — click "Allow." Once the icon switches to its active state, audio capture has started.
+## Choose one listening question
 
-**Note for iOS/Safari users:** Audio may not activate immediately right after the page loads. If that happens, allow the permission and tap the mic button once more — that usually sorts it out.
+Ask whether a particular note matched its intended reference, a phrase ended earlier than planned, or a consonant sounded clear. A graph can help locate a segment; it cannot diagnose breath support or tell you which technique change to make. Nearest-note cents and SCORE do not grade the intended melody. Listen to uncorrected audio when assessing your singing, since Auto-Tune changes the file.
 
-### Step 2 — Set up monitoring (optional)
+Recording gives you evidence to review. The [three-study review](/blog/2026-12-01-self-recording-singing-accuracy-research/) explains why that is different from evidence that daily playback improves everyone’s accuracy. The workflow here is a practical suggestion, not a validated training intervention.
 
-Clicking the speaker icon next to the mic icon routes your voice back to your headphones in real time. Hearing yourself as you sing can help with pitch awareness, especially when you're working on a tricky passage.
+## Download and retain
 
-Click the volume slider icon to set the monitor level anywhere from 0–100%. Start low — around 20–30% — and bring it up to wherever it feels comfortable without being distracting.
+Open Download, select a filled slot, then choose **Original**, MP3, WAV, OGG, or M4A. Original preserves source bytes; conversion formats decode and re-encode locally. WAV does not restore detail already lost in a compressed capture. See [export formats](/blog/2026-05-14-audio-export-format-singing/) for the current output settings.
 
-Plenty of people prefer to skip monitoring entirely and just listen back after. If hearing yourself in real time throws off your concentration, leave it off.
-
-### Step 3 — Record and stop
-
-Choose an **empty A–D slot** in **Takes and backing** before starting a new take. Turning the mic on starts capture and recording; it does not wait for you to sing. The current time appears beside the progress bar, and a take stops automatically at 10 minutes. Recording into an already filled selected slot replaces that slot when the new take is saved.
-
-To stop recording, click the mic button again. The playback button will become active at that point.
-
-<p class="mb-blog-image">
-  <img src="/blog/assets/singing_recorder/singing_recorder_controls.png" alt="Singing Recorder control bar — mic, monitor, monitor level, playback, download, and progress bar">
-</p>
-
-<p align="center">
-  <em>Left to right: mic, monitor, monitor level, play/pause, upload, download, delete. Click or drag anywhere on the progress bar to jump to that point.</em>
-</p>
-
-### Step 4 — Upload an existing audio file and analyze it (optional)
-
-If you already have a take on your device instead of recording fresh in Step 3, click the upload icon in the same control strip and choose a file. Singing Recorder analyzes the uploaded audio locally in your browser, then converts it into the same timeline/history format used for recorded takes.
-
-That means once analysis completes, playback behaves like a finished recording: the progress bar, pitch-related history views, and range/spectrum playback tracking all run from the uploaded file's timeline.
-
-Upload limits and format notes:
-
-- **Max duration:** 10 minutes
-- **Max file size:** 50MB
-- **Accepted picker type:** `audio/*` (actual decode support depends on your browser codec support)
-- **If upload decode fails:** convert to a common format like WAV or MP3 and try again
-
-While analysis is running, transport and edit controls are temporarily blocked and a processing modal appears with progress. Use **Cancel** in that modal if you want to stop analysis mid-way.
-
-### Step 5 — Play back and navigate
-
-Hit the play button to hear your take — whether you captured it in Step 3 or brought it in via Step 4. You can click or drag anywhere on the progress bar to jump straight to that moment. The timestamp displays in minutes:seconds.milliseconds format, so finding a specific section you want to re-examine is pretty easy.
-
-The mic is inactive during playback. Stop or finish playback before recording again, and select an empty slot if you want to preserve the current take. Slots A–D stay in place: a new take does not automatically become A or shift earlier takes to B, C, and D.
-
-### Step 6 — Download
-
-Click Download, choose the filled slot, and pick **Original**, MP3, WAV, OGG, or M4A. Original preserves the actual recording or uploaded file bytes: commonly WebM/Opus on Chrome or Firefox, and often MP4/AAC on Safari. The other four choices decode and re-encode the audio locally; they do not recover quality already lost in the source.
-
-| Format | What it's good for |
-|--------|--------------------|
-| MP3 | Best compatibility. Sending to a teacher, posting online. About 192 kbps, encoded locally. |
-| WAV | 16-bit PCM mono. Larger file, good for keeping long-term or opening in a DAW. |
-| Original | The recording/upload in its actual container, such as WebM or MP4/AAC. No re-encoding. |
-| M4A | AAC-LC, about 128 kbps. Convenient on iPhone and iPad. |
-| OGG | Vorbis, encoded locally. Useful when you want an open format. |
-
-For most purposes: MP3 when sharing, WAV when archiving.
-
-### Step 7 — Delete a take and how recordings are stored
-
-Once you record or upload something, Singing Recorder keeps the take in your browser so it survives a page reload — you can return later in the day and replay or re-export without re-uploading the file. Two things are worth knowing about how that works:
-
-- **Expiry checked when restoring.** The cache uses roughly 24 hours from an item’s last persistence time. Expired items are removed when the app next reads the cache; there is no background timer that guarantees deletion at an exact wall-clock time. Saving again may renew the timestamp. Closing or hiding the page does not promise deletion: pagehide attempts to persist the current bank for restoration.
-
-If you want to clear a take right away without waiting for the timeout:
-
-- Select an empty A–D slot to keep another take. Recording into the selected filled slot asks for overwrite confirmation and then replaces that slot; the other slots do not shift. Use the per-slot ×, Delete all, or the browser’s site-data controls for deliberate deletion.
-
-A refresh can restore locally cached takes in the same browser. Expiry is checked on restore against the last saved timestamp, and browser cleanup can remove data sooner. Download recordings you need beyond a practice session; use the deletion controls when you want to clear them.
-
-## What to Actually Listen For
-
-There's a real difference between passively playing back a recording and listening with a specific purpose. Trying to evaluate everything at once is a recipe for getting overwhelmed and not retaining anything. It's more effective to pick one thing per listening session and actually zero in on it.
-
-### Pitch — where are you losing it?
-
-Pitch is often easier to review after you stop singing and listen back. A phrase that felt centered may sound flat or sharp; compare it with a known reference and the pitch trace rather than attributing the difference to bone conduction.
-
-Things to listen for specifically:
-
-- **Ends of phrases.** A lot of singers unconsciously relax at the end of a line, and the pitch drops with it (going flat). Check whether you're consistently landing your last notes or letting them sag.
-- **The approach to high notes.** The trouble usually starts a note or two before the high note itself. Finding where the pitch first destabilizes gives you something concrete to work on next session.
-- **Vibrato consistency.** If you use vibrato, listen for whether the oscillation stays even or starts to wobble unevenly at any point.
-
-Opening [Vocal Pitch Monitor](https://www.musicalboard.com/vocal-pitch-monitor/) alongside your next take lets you watch a real-time pitch graph while you sing. Small deviations that are hard to catch by ear alone show up clearly on the visual — useful for pinpointing exactly which notes are drifting.
-
-### Breath — is it working with you or against you?
-
-Breath is one of those things that's harder to self-assess in the moment than you'd think. An inhale that feels natural while singing can turn out to be surprisingly audible on playback. On the other hand, a well-placed breath can actually serve the phrasing — so it's not automatically a problem.
-
-Things worth noticing:
-
-- **Noisy inhales.** If the breath sounds scratchy or harsh, it might be worth adjusting your distance from the mic or the timing of your breath.
-- **Phrase endings.** Did you hold notes for their full value, or did they cut off earlier than expected? Running out of air tends to show up at the very end of a phrase.
-- **Legato connections.** If you're going for a smooth, connected sound between notes but it's coming out choppy, the legato breaks are almost always breath breaks in disguise.
-
-### Tone — what's the actual quality of the sound?
-
-Tone is subjective, but there are some things you can assess fairly objectively.
-
-- **Unintended nasality.** "Singing through your nose" might be deliberate for a certain style, or it might be a habit you haven't noticed. High notes are where this tends to creep in most.
-- **Register transitions (chest to head voice).** Check for abrupt breaks or sudden tone changes where registers shift. [Vocal Spectrum](https://www.musicalboard.com/audio-spectrum-analyzer/) shows FFT bars on a log-frequency axis, so you can compare the harmonic pattern before and after the transition. Vowel, loudness, and distance change it as well, so use it as a prompt to listen again.
-- **Breathiness.** Sometimes intentional, sometimes not. If it's showing up only in certain phrases, that's usually a sign those are the spots where your vocal support is running thin.
-
-### Rhythm and diction — are notes landing where you expect them?
-
-These are easy to overlook when you're focused on pitch and tone. Comparing your recording against the original track side by side is especially revealing here.
-
-- **Rushing or dragging.** Notice if you're consistently entering early or late. Singing alongside [Online Metronome](https://www.musicalboard.com/online-metronome/) on your next take — using the tap function to lock in the right tempo — will make any rhythmic tendencies very obvious.
-- **Consonant clarity.** In fast passages, do consonants get swallowed? And in slower ones, are you over-emphasizing them to the point where they're breaking the line?
-
-## Making Recording Review a Habit
-
-### Don't try to fix everything at once
-
-As [Throga's research](https://throga.com/three-reasons-to-record-yourself-singing-regularly/) points out, the most effective approach is to go into each listening session with one specific focus. Decide before you hit play: "today I'm only listening to phrase endings." Then do it. Next time, breath support. The time after that, register breaks. You'll end up analyzing the same passage from multiple angles without burning yourself out.
-
-### Date your files
-
-When you download, include the date and song title in the filename. Listening back two months later to a file named `20260505_practice_verse1.mp3` and actually hearing the difference from where you are now is a better motivator than any abstract progress chart. It also just makes things easier to find later.
-
-### Sending recordings to a coach
-
-MP3 or WAV files exported from Singing Recorder can be shared through email, messaging apps, Google Drive — anywhere. If you're working with an online coach, this makes it easy to send a take for feedback without needing to schedule a synchronous session. It's also useful as an audition prep tool for documenting where you are at a specific point in time.
-
-## Using Singing Recorder as Part of a Practice Flow
-
-[Singing Recorder](https://www.musicalboard.com/singing-recorder/) runs alongside the rest of the tools on MusicalBoard. [Vocal Pitch Monitor](https://www.musicalboard.com/vocal-pitch-monitor/) and [Vocal Spectrum](https://www.musicalboard.com/audio-spectrum-analyzer/) stay active while you're recording, so you can track pitch and spectrum in real time, then review the same sections again on playback with synchronized spectrum history.
-
-A practical example of how this fits together: use [Virtual Piano](https://www.musicalboard.com/virtual-piano/) to find your starting pitch, run through a phrase while watching the Vocal Pitch Monitor, and once it's feeling solid, switch to Singing Recorder to capture a full run-through. Play it back and check the one thing you decided to focus on for that session. If something stands out in a particular bar, jump directly to it on the progress bar and replay it a few times.
-
-The whole loop stays in one browser tab. No switching apps, no re-opening anything — just the practice itself. That might sound like a small thing, but keeping the momentum of a practice session intact is actually kind of important.
-
-The awkwardness of hearing yourself on a recording doesn't really go away. You just get used to it. And when you listen back to your first recording two months down the line, you'll realize how useful that awkward, honest record actually was.
+Takes can survive refresh through local browser caching. Expiry is checked on restore, roughly 24 hours from the last persistence timestamp, and later saves can renew it. Browser cleanup can remove data sooner. Download important recordings; use per-slot ×, Delete all, or site-data controls for deliberate deletion. Closing the tab does not promise immediate erasure.
 
 ## References
 
-- [MediaRecorder API — MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder)
-- [Web Audio API — MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
-- [Three Reasons to Record Yourself Singing Regularly — Throga](https://throga.com/three-reasons-to-record-yourself-singing-regularly/)
-- [Why Recording Yourself is Essential for Vocal Growth — Scarlette Coaching](https://www.scarlettecoaching.com/why-recording-yourself-is-essential-for-vocal-growth/)
+- [MediaRecorder API, MDN](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder).
+- [Web Audio API, MDN](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API).
+- [IndexedDB, MDN](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API).
+- [Self-recording research and evidence limits](/blog/2026-12-01-self-recording-singing-accuracy-research/).

@@ -1,0 +1,197 @@
+{
+  "role": "Deterministic synthetic signal/noise experiment; no human or microphone",
+  "generated_on": "2026-12-07",
+  "sample_rate": 44100,
+  "duration_s": 4.5,
+  "tone_hz": 220,
+  "tone_peak": 0.02,
+  "seed": 20261207,
+  "fade_s": 0.02,
+  "padding_each_end_s": 0.25,
+  "evaluation_interval_s": [
+    0.27,
+    4.23
+  ],
+  "evaluation_rule": "Count only frames fully inside the non-faded tone interval",
+  "noise_profiles": "Seeded Gaussian white; same white realization Fourier-limited to <=1000 Hz; pure 100 Hz hum. Same realization within each profile across SNRs.",
+  "target_component_sha256": "872b95052d0a9fa32730bef488a31c71f2585efaba311426b8b4deaab3809c89",
+  "snr_definition": "20 log10(target component RMS / noise component RMS) on the unfaded interval, before final PCM16 rounding; no mixture normalization",
+  "files": [
+    {
+      "case_id": "clean",
+      "file": "clean.wav",
+      "noise_kind": "none",
+      "snr_db": null,
+      "wav_sha256": "514f38926bfa3b83d9d09cfc232feb968ddba78ca1e4243acffdf539822b204b",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.0,
+      "mixture_rms_dbfs_readback": -36.99074867673117,
+      "mixture_peak_dbfs_readback": -33.9841726993587
+    },
+    {
+      "case_id": "white-snr-+20",
+      "file": "white-snr-+20.wav",
+      "noise_kind": "white",
+      "snr_db": 20,
+      "wav_sha256": "640101c2d3ded61610d3a31d378f748a04b5dd27d8e473fa3d8d62984b9a1167",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.0014140894914446403,
+      "mixture_rms_dbfs_readback": -36.94878268583288,
+      "mixture_peak_dbfs_readback": -31.90653217337988
+    },
+    {
+      "case_id": "white-snr-+10",
+      "file": "white-snr-+10.wav",
+      "noise_kind": "white",
+      "snr_db": 10,
+      "wav_sha256": "a0238d478e6e23059eb3cf6de3b53152855c6e74989aec242416ee0f4942917a",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.004471743608274251,
+      "mixture_rms_dbfs_readback": -36.580528389046364,
+      "mixture_peak_dbfs_readback": -28.517961041465277
+    },
+    {
+      "case_id": "white-snr-+0",
+      "file": "white-snr-+0.wav",
+      "noise_kind": "white",
+      "snr_db": 0,
+      "wav_sha256": "967e86eb8d71e5ae9795c6a2e2025da344be77c43c4cbee4df3e7dee62448f74",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.014140894914446403,
+      "mixture_rms_dbfs_readback": -33.98692940625483,
+      "mixture_peak_dbfs_readback": -21.926412544354843
+    },
+    {
+      "case_id": "white-snr--10",
+      "file": "white-snr--10.wav",
+      "noise_kind": "white",
+      "snr_db": -10,
+      "wav_sha256": "92ddec47234a8886cc30a67ba3ecd23842e2d07a4558fd9261b3dc419fa4df87",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.04471743608274251,
+      "mixture_rms_dbfs_readback": -26.580536721392892,
+      "mixture_peak_dbfs_readback": -13.327984887804117
+    },
+    {
+      "case_id": "white-snr--20",
+      "file": "white-snr--20.wav",
+      "noise_kind": "white",
+      "snr_db": -20,
+      "wav_sha256": "0de6885e667459a11e971dfa5d5be1d0732769fcd8bf3a9fca3880e32d4bd5d4",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.14140894914446403,
+      "mixture_rms_dbfs_readback": -16.948793138724515,
+      "mixture_peak_dbfs_readback": -3.6400532092593507
+    },
+    {
+      "case_id": "bandlimited-snr-+20",
+      "file": "bandlimited-snr-+20.wav",
+      "noise_kind": "bandlimited",
+      "snr_db": 20,
+      "wav_sha256": "31487babd2f403147363176beffd3fa573508bd9bf81ec88b4f5af80d33653f0",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.0014140894914446403,
+      "mixture_rms_dbfs_readback": -36.95355768088135,
+      "mixture_peak_dbfs_readback": -32.22551133351109
+    },
+    {
+      "case_id": "bandlimited-snr-+10",
+      "file": "bandlimited-snr-+10.wav",
+      "noise_kind": "bandlimited",
+      "snr_db": 10,
+      "wav_sha256": "b2574711b7e0bf13c850a54c38abe1f59ba61a280ecd1ee2d0d0de25c576096c",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.0044717436082742515,
+      "mixture_rms_dbfs_readback": -36.59434148057267,
+      "mixture_peak_dbfs_readback": -28.72537377824186
+    },
+    {
+      "case_id": "bandlimited-snr-+0",
+      "file": "bandlimited-snr-+0.wav",
+      "noise_kind": "bandlimited",
+      "snr_db": 0,
+      "wav_sha256": "692a96b80b1df191fdd0fb72db6b811fa9fd7d219a9bc079d345d57590edccaf",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.014140894914446405,
+      "mixture_rms_dbfs_readback": -34.0110206248605,
+      "mixture_peak_dbfs_readback": -22.123865658416165
+    },
+    {
+      "case_id": "bandlimited-snr--10",
+      "file": "bandlimited-snr--10.wav",
+      "noise_kind": "bandlimited",
+      "snr_db": -10,
+      "wav_sha256": "23b91ac9deb2be223b53dafae602c2aac89d6e0bd7ff445308dbbfe9eaf10231",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.04471743608274251,
+      "mixture_rms_dbfs_readback": -26.59435834652512,
+      "mixture_peak_dbfs_readback": -13.494334006958224
+    },
+    {
+      "case_id": "bandlimited-snr--20",
+      "file": "bandlimited-snr--20.wav",
+      "noise_kind": "bandlimited",
+      "snr_db": -20,
+      "wav_sha256": "fffb1f0646ba92ccc2c73764e05d3a6e51f205614e7d6322a64936edd9889e93",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.14140894914446406,
+      "mixture_rms_dbfs_readback": -16.95354639867364,
+      "mixture_peak_dbfs_readback": -3.9652885468856445
+    },
+    {
+      "case_id": "hum100-snr-+20",
+      "file": "hum100-snr-+20.wav",
+      "noise_kind": "hum100",
+      "snr_db": 20,
+      "wav_sha256": "bba79f860bae9cae17ea35665cc427459b2d59442bf84059978e729e0a6d3b89",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.0014140894914446405,
+      "mixture_rms_dbfs_readback": -36.9477491665561,
+      "mixture_peak_dbfs_readback": -33.18650981434835
+    },
+    {
+      "case_id": "hum100-snr-+10",
+      "file": "hum100-snr-+10.wav",
+      "noise_kind": "hum100",
+      "snr_db": 10,
+      "wav_sha256": "58f0cf818ac89ef278ae085c0588eb1c643a920ad8e14f534d602a89abd5b17e",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.004471743608274251,
+      "mixture_rms_dbfs_readback": -36.57756353271451,
+      "mixture_peak_dbfs_readback": -31.669676404630906
+    },
+    {
+      "case_id": "hum100-snr-+0",
+      "file": "hum100-snr-+0.wav",
+      "noise_kind": "hum100",
+      "snr_db": 0,
+      "wav_sha256": "3b05c6a77d9f6f63957612639bc22d90fafc5742ea0939601e7445c9e770bce2",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.014140894914446403,
+      "mixture_rms_dbfs_readback": -33.98145502524347,
+      "mixture_peak_dbfs_readback": -28.103940352126298
+    },
+    {
+      "case_id": "hum100-snr--10",
+      "file": "hum100-snr--10.wav",
+      "noise_kind": "hum100",
+      "snr_db": -10,
+      "wav_sha256": "6257d50ce2fe77f33f6d360000b72d8de4041e8b2156ac65ca633e6b5965fa31",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.04471743608274251,
+      "mixture_rms_dbfs_readback": -26.577272872200524,
+      "mixture_peak_dbfs_readback": -21.756031275455708
+    },
+    {
+      "case_id": "hum100-snr--20",
+      "file": "hum100-snr--20.wav",
+      "noise_kind": "hum100",
+      "snr_db": -20,
+      "wav_sha256": "966ddaeca4da41229ac07e8fb5d042fdad4ac811b276fe394827aa7e1ce1386d",
+      "target_rms_before_quantization": 0.014140894914446403,
+      "noise_rms_before_quantization": 0.14140894914446406,
+      "mixture_rms_dbfs_readback": -16.947714430673393,
+      "mixture_peak_dbfs_readback": -13.256959312429661
+    }
+  ]
+}

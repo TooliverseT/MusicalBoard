@@ -1,0 +1,32 @@
+{
+  "role": "Generated single tones; no singer or practice results",
+  "files": [
+    {
+      "file": "target-a4.wav",
+      "sample_rate": 44100,
+      "duration_s": 3.5,
+      "sha256": "1c8839e0f48a5667f4030c52dbec1bbbdb659dde72865feb576572e1b7e67720",
+      "target_note": "A4",
+      "assigned_hz": 440.0,
+      "assigned_target_error_cents": 0
+    },
+    {
+      "file": "wrong-b4.wav",
+      "sample_rate": 44100,
+      "duration_s": 3.5,
+      "sha256": "e11e1b073a3db5f4eb874e2df2f21f460a8e81985086c29eee88a2eda3fe2e7c",
+      "target_note": "A4",
+      "assigned_hz": 493.8833012561241,
+      "assigned_target_error_cents": 200
+    },
+    {
+      "file": "flat-a4.wav",
+      "sample_rate": 44100,
+      "duration_s": 3.5,
+      "sha256": "e9b28689b309e5b9289020b040544f80ee29102175ed657fd9f8ed15241b4e9a",
+      "target_note": "A4",
+      "assigned_hz": 432.44106335991046,
+      "assigned_target_error_cents": -30
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+score,range_low,range_high,note,midi,count,accuracy_p25,coverage_relative
+96.497297297,E4,G4,C4,60,47,100,0.391666667
+96.497297297,E4,G4,E4,64,18,64,0.150000000
+96.497297297,E4,G4,G4,67,120,100,1.000000000

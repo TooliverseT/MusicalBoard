@@ -1,131 +1,105 @@
 ---
-title: "What Is Vocal Intonation — How It Differs from Pitch, and How to Actually Improve It"
+title: "Vocal Intonation: Compare Your Singing with the Intended Note"
 date: 01 May 2026
 tags: ["Vocal Pitch Monitor"]
-excerpt: "A clear breakdown of the difference between vocal intonation and pitch, why you might be singing out of tune, and practical exercises you can start using today to improve your intonation."
+excerpt: "Listen to retained A4, wrong-note B4, and flat-A4 WAVs with actual browser scores. Separate the intended target from detected note names and nearest-note SCORE before interpreting your singing."
+modified: 2026-12-04
 ---
 
-Vocal intonation is **how accurately you reach and sustain your intended notes while singing**. It's a slightly different concept from pitch — which just refers to how high or low a sound is — and understanding that difference can really sharpen the direction of your practice. In this post, I'll clarify how the two terms relate, walk through the real reasons intonation tends to go off, and cover a step-by-step approach to fixing it using tools like the [Vocal Pitch Monitor](https://www.musicalboard.com/vocal-pitch-monitor/) — all of which run directly in your browser.
+**Intonation asks whether you sang the notes you intended.** A pitch detector estimates a frequency; it does not know your melody. A steady B4 can look well centered while being the wrong note for a phrase that calls for A4. This guide shows how to keep the reference, detected note, and recording together when you inspect your singing with [Vocal Pitch Monitor](/vocal-pitch-monitor/).
 
-## Pitch vs. Intonation — Similar, But Not the Same
+## Pitch, intonation, and the reference
 
-These two words get used interchangeably a lot, but they mean slightly different things.
+Pitch describes the perceived highness or lowness of a sound. For a periodic tone, the fundamental frequency is an important physical correlate: A4 is 440 Hz in the tuning used by MusicalBoard. Intonation concerns pitch accuracy in context, including the relationship between notes. A deliberate slide or vibrato needs that musical context too; a perfectly horizontal trace is not the goal for every phrase.
 
-**Pitch** is the actual highness or lowness of a sound. It's determined by how fast your vocal cords vibrate and can be expressed as a frequency — A4 at 440Hz, for example. When someone says an instrument is "in tune" or "out of tune," they're talking about pitch.
+For a known target frequency, signed error in cents is `1200 × log₂(detected frequency / target frequency)`. Positive means above that reference; negative means below it. With A4 as the target, B4 is +200 cents even though B4 is itself an equal-tempered note. The [research and calculation review](/blog/2026-12-01-self-recording-singing-accuracy-research/) includes a reproducible example of this distinction.
 
-**Intonation** refers to the pattern of pitch accuracy — how well your pitch aligns with the target note throughout a performance, and how steadily it holds there. Good intonation means you're not sharp or flat, and that the movement between notes is clean and consistent. According to [Wikipedia's entry on musical intonation](https://en.wikipedia.org/wiki/Intonation_(music)), vocal intonation carries a broader meaning than any single note's pitch, and covers deviation in both the sharp and flat directions.
+MusicalBoard's cents readout uses the **nearest equal-tempered note**, not a target supplied by your score. Vocal Range Test SCORE summarizes accepted frames' proximity to nearby tempered notes; it does not recognize the intended melody. A high SCORE cannot establish that a passage was sung correctly. Keep the target note names beside any numbers you compare.
 
-The short version:
+## Listen to a wrong note that still scores 100
 
-- Pitch → what frequency is this note right now
-- Intonation → how accurately and consistently am I hitting my target notes throughout the song
+These three files are generated single tones, **not recordings of a singer**. Each lasts 3.5 seconds, with a three-second tone and short silence at both ends. The assigned target is A4 for all three files. The examples extend the assigned-frequency calculations with retained audio and actual browser imports.
 
-In practice, if you hold a note and it drifts flat toward the end, if you arrive slightly under the target on high notes, or if fast passages feel like the pitches are blurring together — those are all intonation problems. You'll often hear people describe this as "unstable pitch," which is really just another way of saying the same thing.
+| Input | Assigned error from target A4 | Browser RANGE | Browser SCORE |
+|---|---|---|---|
+| A4 reference, 440 Hz | 0 cents | A4–A4 | 100 |
+| B4 comparison, about 493.88 Hz | +200 cents | B4–B4 | 100 |
+| A4 comparison, 30 cents flat | −30 cents | A4–A4 | 72 |
 
-## Why Your Pitch Wavers When You Sing
+**A4 reference:**
+<audio controls preload="none" aria-label="Generated A4 target reference"><source src="/blog/assets/vocal_pitch_monitor/target-note-comparison/target-a4.wav" type="audio/wav"></audio>
 
-Intonation problems don't come from a single source. There are broadly three places they can originate.
+[Download A4 WAV](/blog/assets/vocal_pitch_monitor/target-note-comparison/target-a4.wav).
 
-### You're Not Hearing Your Own Voice Accurately
+**B4, the wrong target note:**
+<audio controls preload="none" aria-label="Generated B4 wrong-note comparison"><source src="/blog/assets/vocal_pitch_monitor/target-note-comparison/wrong-b4.wav" type="audio/wav"></audio>
 
-You hear your live voice through both air conduction and bone conduction, while a microphone captures airborne sound shaped by its placement and response. That can change perceived timbre, but it does not establish a systematic pitch error or prove why you sing flat. Use a comfortable reference note, listen back, and compare the pitch trace to that reference.
+[Download B4 WAV](/blog/assets/vocal_pitch_monitor/target-note-comparison/wrong-b4.wav).
 
-### Breath Support and Cord Control
+**A4, 30 cents flat:**
+<audio controls preload="none" aria-label="Generated A4 thirty cents flat"><source src="/blog/assets/vocal_pitch_monitor/target-note-comparison/flat-a4.wav" type="audio/wav"></audio>
 
-Pitch depends on interacting vocal-fold tension, vibration, airflow, and pressure. Running out of breath or adding strain can accompany drift, but a pitch graph cannot diagnose the underlying cause. Compare easy sustained notes and short phrases; keep effort comfortable rather than trying to fix every flat note by blowing harder.
+[Download flat A4 WAV](/blog/assets/vocal_pitch_monitor/target-note-comparison/flat-a4.wav).
 
-### Ear Training Still Has Room to Grow
+Listen to the reference and B4 in turn. B4 is a different note, although the browser gives it the same SCORE as A4. The flat A4 stays in A4's nearest-note column while receiving a lower score. The **target error** column describes the assigned source frequencies; the **RANGE and SCORE** columns are observed app outputs. Neither column reports a human performance.
 
-If you don't have a clear internal model of what the target pitch should sound like before you sing it, it's hard to notice — let alone fix — when you're drifting. Intonation is as much an ear training problem as it is a technique problem. Work on one without the other and you'll keep hitting a ceiling.
+<p class="mb-blog-image"><img src="/blog/assets/vocal_pitch_monitor/target-note-comparison/wrong-b4-browser.png" alt="Actual browser import of the generated B4 file showing SCORE 100 and RANGE B4 to B4"></p>
+<p align="center"><em>Chromium/Linux, December 4, 2026: imported B4, Range gate 50%, Low C3–High C6, Accuracy and Coverage on. A4 was our external target; the app was not supplied a melody to grade.</em></p>
 
-This is where the [Singing Recorder](https://www.musicalboard.com/singing-recorder/)'s instant playback comes in handy — recording and immediately listening back lets you compare what you thought you were singing with what actually came out. Repeating that loop helps your ear build a more accurate internal reference over time.
+To reproduce, import each WAV into [Singing Recorder](/singing-recorder/) and open [Vocal Range Test](/vocal-range-test/) in the same tab. Use the settings in the caption and read the whole paused take. The browser decoded these mono PCM16 files at 44.1 kHz. Current Rust calculations reproduced the displayed scores and ranges; the flat comparison's unrounded native mean was about 72.21, displayed as 72.
 
-## How to Actually Improve Your Intonation
+[Browser observations](/blog/assets/vocal_pitch_monitor/target-note-comparison/browser-results.json), [assigned inputs and file hashes](/blog/assets/vocal_pitch_monitor/target-note-comparison/inputs.json), and [detected candidates for B4](/blog/assets/vocal_pitch_monitor/target-note-comparison/wrong-b4-frames.csv) retain the evidence. These easy single tones demonstrate the metric's reference, not its accuracy on every voice. Use the intended note name beside the graph when checking your own phrase.
 
-### Step 1 — See Where You're Off Before Trying to Fix It
+## First check what the trace represents
 
-If you don't know where you're going wrong, you don't know what to fix. The fastest way to find out is to watch your pitch in real time as you sing.
-
-[Vocal Pitch Monitor](https://www.musicalboard.com/vocal-pitch-monitor/) works as soon as you allow microphone access in your browser. No installation, no account, no cost. The vertical axis shows note names (C, D, E…) and the horizontal axis shows time, so you can immediately see whether the line stays flat when you hold a note or starts wandering.
-
-Once you have located an unstable passage, Vocal Range Test can summarize the accepted frames’ distance from the nearest equal-tempered note. Its SCORE does not know the intended melody: an accurately centered wrong note can score highly. Compare the same exercise and settings, and listen to the target separately.
-
-<p class="mb-blog-image">
-  <img src="/blog/assets/vocal_pitch_monitor/pitch_monitor.png" alt="Real-time pitch graph on Vocal Pitch Monitor — vertical axis shows note names, horizontal axis shows time">
-</p>
-
-<p align="center">
-  <em>The Vocal Pitch Monitor in action. You can see in real time exactly how far the line deviates from your target note.</em>
-</p>
-
-Specific things to look for:
-
-- When you start a note, does the line land immediately on the target, or does it slide up from below?
-- While you're holding the note, does the line stay flat, or does it sag toward the end?
-- If you're using vibrato, does the waveform oscillate at a consistent rate and width?
-
-### Step 2 — Tune Your Ear With a Drone
-
-A sustained reference can help you compare your voice against one pitch. MusicalBoard’s Virtual Piano plays a finite, decaying sample; enable Sustain to let it finish after release and replay it when it fades.
-
-Find a reference note comfortable for your voice in [Virtual Piano](https://www.musicalboard.com/virtual-piano/), click it, then try to match it with a sustained "ahh" vowel. Run the pitch monitor at the same time so you can see how close you're actually getting — deviations of just a few Hz show up clearly on the graph. The more you repeat this, the clearer your internal benchmark for each pitch becomes.
-
-### Step 3 — Find Your Problem Notes in Scale Practice
-
-Mindlessly running scales from top to bottom is less effective than identifying which specific notes give you trouble and targeting those. Open [Vocal Scales](https://www.musicalboard.com/vocal-scales/), turn on the scale accompaniment, and sing through it with the pitch monitor running. Any notes that consistently drift away from the target line are worth isolating and drilling with the drone approach.
-
-As suggested in [NAfME's guide to teaching intonation to beginners](https://nafme.org/blog/teaching-intonation-to-beginning-musicians-setting-up-for-success-from-day-one/), when the pitch graph starts getting messy, slowing the tempo down is usually the first move. Use the tap tempo feature in [Online Metronome](https://www.musicalboard.com/online-metronome/) to match your current pace, then bring it back up gradually as your intonation stabilizes.
+Allow microphone access and sing one comfortable note. The monitor plots estimated note height against time. Use a single voice, preferably with headphones if a reference or backing track is playing. Speaker sound and accompaniment can influence detection.
 
 <p class="mb-blog-image">
-  <img src="/blog/assets/vocal_pitch_monitor/scales_and_monitor.png" alt="MusicalBoard dashboard with Vocal Scales and Pitch Monitor open simultaneously">
+  <img src="/blog/assets/vocal_pitch_monitor/pitch_monitor.png" alt="Vocal Pitch Monitor showing detected note height over time">
 </p>
+<p align="center"><em>The trace shows detected pitch. Compare its note height with a reference you have chosen; the graph does not identify your intended melody.</em></p>
 
-<p align="center">
-  <em>Running the scale accompaniment alongside the pitch monitor makes it easy to spot exactly which notes are slipping.</em>
+If the line disappears, check microphone permission, level, Low–High, and Pitch gate before deciding you sang poorly. If it jumps an octave, listen to the original and try a simpler single note. An octave jump can be a detection error: our [220/440 Hz experiment](/blog/2026-11-11-pitch-detection-octave-error-220-440/) demonstrates that possibility with synthetic inputs. A graph alone cannot diagnose breath support, vocal-fold control, or tension.
+
+Your live voice and a recording can sound different because of bone conduction and the microphone's response. That difference in timbre does not prove why a note is flat. Check an audible reference rather than assuming that the recording is a complete representation of what every listener hears.
+
+## A reference-and-retry workflow
+
+This is a suggested way to inspect a short attempt, not a training intervention tested on MusicalBoard.
+
+1. **Choose the note.** Play a comfortable key in [Virtual Piano](/virtual-piano/) and write down its name. The piano uses a finite, decaying sample. Sustain lets it finish after release; replay it when it fades. It is not a continuous drone.
+2. **Sing a short attempt.** Match the reference with an easy vowel or hum. Check the detected note name as well as its cents. Do not chase a number by pushing your voice higher or louder.
+3. **Record the original.** In [Singing Recorder](/singing-recorder/), select empty Take A. Listen for one question, such as whether the final part of a held A4 falls below its start. Review the same moment on the trace.
+4. **Change one thing in Take B.** Replay the reference or slow a two-note interval. Keep microphone distance, vowel, key, and analysis settings similar. Set each take's playhead to the corresponding phrase before comparing; slots do not automatically align phrases.
+5. **Retry without watching.** Use empty Take C, then check the original playback and target again. This helps you ask whether the immediate retry is repeatable; it does not establish long-term improvement.
+
+Download recordings you want to retain. Take storage is local browser storage with retention limits, not a permanent archive. Use uncorrected recordings for this comparison: Auto-Tuned audio describes processing, not a change in your unprocessed singing.
+
+## Add scales when the question involves movement
+
+[Vocal Scales](/vocal-scales/) plays sampled piano patterns at the selected key and tempo. Choose a short pattern and use its audible notes as your references. The pitch trace remains an estimate of your input; do not assume it automatically grades each scale note.
+
+<p class="mb-blog-image">
+  <img src="/blog/assets/vocal_pitch_monitor/scales_and_monitor.png" alt="Vocal Scales and Vocal Pitch Monitor open together on the dashboard">
 </p>
+<p align="center"><em>Use the accompaniment to establish the reference sequence, then compare detected note names and original playback with that sequence.</em></p>
 
-### Step 4 — Use Recording for Honest Feedback
+If an interval is unclear, slow it down and compare its two endpoints separately. Select a tempo at which you can listen and respond comfortably; no fixed tempo or repetition count is required. An interval exercise answers a different question from a held note: did you move by the intended distance, rather than merely center each endpoint near some piano key?
 
-What you hear while you're singing and what a recording captures are genuinely different things. Bone conduction is filtered out in a recording, which means playback is much closer to what everyone else actually hears. As [London Singing Institute points out](https://www.londonsinginginstitute.co.uk/why-are-you-singing-out-of-tune-and-how-to-fix-it/), it's surprisingly common for singers to hear for the first time — through a recording — that they've been singing flat.
+## What the evidence supports about feedback and warm-up
 
-[Singing Recorder](https://www.musicalboard.com/singing-recorder/) handles recording, playback, and download all in the browser. The pitch monitor stays running during recording, so you get two rounds of feedback — once live, and again on playback. During playback, a moving marker on the graph tracks exactly where in the recording any given moment falls, so you can pinpoint the precise moment a pitch went off.
+Blanco, Tassani, and Ramirez's [2021 pitch-matching study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8297736/) found benefits from target-aware visual feedback in a specific novice single-note task. Its transfer phase used the same five targets in a different order. It did not test MusicalBoard, daily recording, new songs, or long-term retention. A generic moving trace is also different from that study's explicit target display.
 
-## Things People Often Overlook in Intonation Practice
+Recording provides material to review, but repeated playback alone has not been established by the studies reviewed here as a universal way to improve singing. The [three-study review](/blog/2026-12-01-self-recording-singing-accuracy-research/) distinguishes self-evaluation from an improvement intervention.
 
-**Skipping the warm-up.** Jumping straight into middle or upper range without warming up means your cords aren't flexible enough yet for clean interval movement. A 5–7 minute warm-up — lip trills, humming, low-range scales in that order — makes a visible difference in how stable the graph looks.
+If gentle humming or another familiar warm-up is part of your routine, keep it comfortable. We do not prescribe a 5–7 minute sequence or claim that it makes the graph more stable: the sources here do not establish that effect or dose. Likewise, there is no evidence here that three 20-minute sessions outperform an hour for most singers. Choose manageable attempts, rest when needed, and stop if singing causes discomfort. Persistent difficulties deserve individual advice rather than diagnosis from the graph.
 
-**Practicing past the point of fatigue.** As [K&M Music School notes from their a cappella coaching](https://kandmmusicschool.com/blogs/voice-lessons/10-tips-for-enhancing-intonation-in-a-cappella-performances/), a tired voice loses its pitch center. Three 20-minute sessions spread through the day will almost always beat a single hour-long block for most people.
+## Leave a specific observation for the next attempt
 
-**Repeating the whole song instead of the problem spots.** Running from beginning to end means spending most of your time on the parts that are already working. The pitch monitor shows you where things slip — drill those sections, not everything else.
-
-**Only doing scales and skipping interval training.** Scales are important, but real songs are full of jumps — thirds, fifths, octaves. Arpeggios (singing the notes of a chord in sequence) are a good complement to scale work because they specifically train the accuracy of those leaps.
-
-## Practicing with MusicalBoard's Vocal Pitch Monitor
-
-The [Vocal Pitch Monitor](https://www.musicalboard.com/vocal-pitch-monitor/) serves as a visual anchor throughout the whole intonation practice process. Allow microphone access, sing, and the real-time graph appears. You can also save sessions to use as comparison material later.
-
-Here's what a practical session flow looks like:
-
-1. Find a reference pitch in Virtual Piano and let the drone ring.
-2. With the Vocal Pitch Monitor on, match the drone using humming or an "ahh" vowel as a warm-up.
-3. Turn on Vocal Scales accompaniment and run through scales while watching for which notes drift on the graph.
-4. Isolate the problem notes and drill them individually.
-5. Record a full run in Singing Recorder and review the graph on playback.
-
-The whole cycle runs in one browser tab. No apps to install, no extra hardware.
-
-Intonation isn't about natural talent. It's about knowing exactly where and how your pitch is wavering, and making targeted corrections until those tendencies change. If you've never looked at your pitch on a graph before, five minutes of singing will show you patterns you probably didn't know were there.
-
-## Closing
-
-The core of intonation practice is learning not to rely on feel alone — it's pairing **what you hear with what the data shows you**. A real-time pitch graph tells you where things are slipping. Recorded playback and a session SCORE tell you whether those slips are getting smaller over time. Together, they give you something to actually work with.
-
-Start small and keep it consistent. Even just the loop of: check your reference pitch → sing a short phrase → isolate the problem note → listen back. Done daily, pitch stability tends to improve faster than most people expect.
+A useful note is “The target was A4; Take B held its ending closer to that reference than A, but C drifted again.” That is an example of a comparison record, not a reported result. Note names, original audio, and comparable settings make that statement interpretable. A higher session SCORE alone does not.
 
 ## References
 
-- [Intonation (music) - Wikipedia](https://en.wikipedia.org/wiki/Intonation_(music))
-- [Singing in Tune - Chorus America](https://chorusamerica.org/singers/singing-tune)
-- [Teaching Intonation to Beginning Musicians - NAfME](https://nafme.org/blog/teaching-intonation-to-beginning-musicians-setting-up-for-success-from-day-one/)
-- [Why Are You Singing Out of Tune and How to Fix It - London Singing Institute](https://www.londonsinginginstitute.co.uk/why-are-you-singing-out-of-tune-and-how-to-fix-it/)
-- [10 Tips for Enhancing Intonation in A Cappella Performances - K&M Music School](https://kandmmusicschool.com/blogs/voice-lessons/10-tips-for-enhancing-intonation-in-a-cappella-performances/)
+- [Intonation (music), Wikipedia](https://en.wikipedia.org/wiki/Intonation_(music)) — terminology, not evidence of a practice effect.
+- [Blanco, Tassani, and Ramirez (2021), Effects of Visual and Auditory Feedback in Violin and Singing Voice Pitch Matching Tasks](https://pmc.ncbi.nlm.nih.gov/articles/PMC8297736/) — short target-matching experiment, with the limits described above.
+- [Does Self-Recording Improve Singing Accuracy?](/blog/2026-12-01-self-recording-singing-accuracy-research/) — source access notes and the target-versus-nearest-note calculation.

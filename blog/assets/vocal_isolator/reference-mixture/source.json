@@ -1,0 +1,59 @@
+{
+  "title": "VocalSet: A Singing Voice Dataset",
+  "creators": [
+    {
+      "name": "Wilkins, Julia",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Prem Seetharaman",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Alison Wahl",
+      "affiliation": "Northwestern University"
+    },
+    {
+      "name": "Bryan Pardo",
+      "affiliation": "Northwestern University"
+    }
+  ],
+  "source_doi": "https://doi.org/10.5281/zenodo.1193957",
+  "record_url": "https://zenodo.org/records/1193957",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_member": "FULL/female9/scales/straight/f9_scales_straight_a.wav",
+  "source_wav_sha256": "d82ce344ad264b91924b823b046e6ec2779c8e5dcc7d26b89f5cddeadb0d3e7f",
+  "zip_member_crc32": 1868605846,
+  "retrieved_on": "2026-12-04",
+  "edits": {
+    "excerpt_start_s": 0,
+    "excerpt_duration_s": 6,
+    "padding_each_end_s": 0.5,
+    "vocal_gain": 3.7835216494845363,
+    "vocal_peak": 0.28,
+    "bass_fundamental_hz": 110,
+    "bass_peak_coefficients": [
+      0.38,
+      0.06
+    ],
+    "right_backing_gain": 0.85,
+    "sample_rate": 44100,
+    "duration_s": 7.0
+  },
+  "ground_truth_scope": "Known clean vocal and generated accompaniment waveforms, not manually annotated sung pitches. Agreement with a detector on the reference is not true singing-pitch accuracy.",
+  "files": [
+    {
+      "file": "vocal-reference.wav",
+      "sha256": "75f30dab299d09b8e40711f9295d2ac54273ca4045ea3d93a4c05a631563a5e2"
+    },
+    {
+      "file": "backing-reference.wav",
+      "sha256": "a80d5db0e967adbff0c0793f9f965b1e8730275abddd3dfc3a9fc9caa9edec9c"
+    },
+    {
+      "file": "constructed-mix.wav",
+      "sha256": "b07745689b3966f573f6ebb81d2fbb773e1558bdd4e00c20a949574de04ba252"
+    }
+  ]
+}

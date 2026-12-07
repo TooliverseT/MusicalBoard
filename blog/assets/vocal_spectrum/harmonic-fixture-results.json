@@ -14,7 +14,7 @@
       "fft_size": 2048,
       "sample_rate": 48000,
       "bin_hz": 23.4375,
-      "spectrum_floor_db": -37.878787878787875,
+      "spectrum_floor_db": -52.27272727272727,
       "band_hz": [
         80.0,
         16000.0
@@ -22,15 +22,15 @@
       "stats_default_band": {
         "peak_hz": 222.66,
         "level_db": -16.37,
-        "centroid_hz": 319.25,
-        "rms": 0.073028
+        "centroid_hz": 324.46,
+        "rms_db": -24.32
       },
       "harmonics": [
         {
           "harmonic": 1,
           "target_hz": 220.0,
           "strongest_bin_index": 9,
-          "strongest_bin_center_hz": 222.656,
+          "strongest_bin_label_hz": 222.656,
           "strongest_bin_db": -16.37,
           "offset_hz_from_target": 2.656
         },
@@ -38,7 +38,7 @@
           "harmonic": 2,
           "target_hz": 440.0,
           "strongest_bin_index": 19,
-          "strongest_bin_center_hz": 457.031,
+          "strongest_bin_label_hz": 457.031,
           "strongest_bin_db": -24.93,
           "offset_hz_from_target": 17.031
         },
@@ -46,7 +46,7 @@
           "harmonic": 3,
           "target_hz": 660.0,
           "strongest_bin_index": 28,
-          "strongest_bin_center_hz": 667.969,
+          "strongest_bin_label_hz": 667.969,
           "strongest_bin_db": -32.15,
           "offset_hz_from_target": 7.969
         },
@@ -54,7 +54,7 @@
           "harmonic": 4,
           "target_hz": 880.0,
           "strongest_bin_index": 37,
-          "strongest_bin_center_hz": 878.906,
+          "strongest_bin_label_hz": 878.906,
           "strongest_bin_db": -90.0,
           "offset_hz_from_target": -1.094
         }
@@ -71,7 +71,7 @@
       "fft_size": 2048,
       "sample_rate": 48000,
       "bin_hz": 23.4375,
-      "spectrum_floor_db": -37.878787878787875,
+      "spectrum_floor_db": -52.27272727272727,
       "band_hz": [
         80.0,
         16000.0
@@ -79,15 +79,15 @@
       "stats_default_band": {
         "peak_hz": 457.03,
         "level_db": -19.06,
-        "centroid_hz": 347.43,
-        "rms": 0.072576
+        "centroid_hz": 357.18,
+        "rms_db": -24.88
       },
       "harmonics": [
         {
           "harmonic": 1,
           "target_hz": 220.0,
           "strongest_bin_index": 9,
-          "strongest_bin_center_hz": 222.656,
+          "strongest_bin_label_hz": 222.656,
           "strongest_bin_db": -19.17,
           "offset_hz_from_target": 2.656
         },
@@ -95,7 +95,7 @@
           "harmonic": 2,
           "target_hz": 440.0,
           "strongest_bin_index": 19,
-          "strongest_bin_center_hz": 457.031,
+          "strongest_bin_label_hz": 457.031,
           "strongest_bin_db": -19.06,
           "offset_hz_from_target": 17.031
         },
@@ -103,7 +103,7 @@
           "harmonic": 3,
           "target_hz": 660.0,
           "strongest_bin_index": 28,
-          "strongest_bin_center_hz": 667.969,
+          "strongest_bin_label_hz": 667.969,
           "strongest_bin_db": -36.88,
           "offset_hz_from_target": 7.969
         },
@@ -111,7 +111,7 @@
           "harmonic": 4,
           "target_hz": 880.0,
           "strongest_bin_index": 37,
-          "strongest_bin_center_hz": 878.906,
+          "strongest_bin_label_hz": 878.906,
           "strongest_bin_db": -90.0,
           "offset_hz_from_target": -1.094
         }
@@ -128,7 +128,7 @@
       "fft_size": 2048,
       "sample_rate": 48000,
       "bin_hz": 23.4375,
-      "spectrum_floor_db": -37.878787878787875,
+      "spectrum_floor_db": -52.27272727272727,
       "band_hz": [
         80.0,
         16000.0
@@ -136,15 +136,15 @@
       "stats_default_band": {
         "peak_hz": 457.03,
         "level_db": -16.38,
-        "centroid_hz": 472.09,
-        "rms": 0.07381
+        "centroid_hz": 464.58,
+        "rms_db": -24.38
       },
       "harmonics": [
         {
           "harmonic": 1,
           "target_hz": 220.0,
           "strongest_bin_index": 9,
-          "strongest_bin_center_hz": 222.656,
+          "strongest_bin_label_hz": 222.656,
           "strongest_bin_db": -28.97,
           "offset_hz_from_target": 2.656
         },
@@ -152,7 +152,7 @@
           "harmonic": 2,
           "target_hz": 440.0,
           "strongest_bin_index": 19,
-          "strongest_bin_center_hz": 457.031,
+          "strongest_bin_label_hz": 457.031,
           "strongest_bin_db": -16.38,
           "offset_hz_from_target": 17.031
         },
@@ -160,7 +160,7 @@
           "harmonic": 3,
           "target_hz": 660.0,
           "strongest_bin_index": 28,
-          "strongest_bin_center_hz": 667.969,
+          "strongest_bin_label_hz": 667.969,
           "strongest_bin_db": -25.35,
           "offset_hz_from_target": 7.969
         },
@@ -168,7 +168,7 @@
           "harmonic": 4,
           "target_hz": 880.0,
           "strongest_bin_index": 37,
-          "strongest_bin_center_hz": 878.906,
+          "strongest_bin_label_hz": 878.906,
           "strongest_bin_db": -90.0,
           "offset_hz_from_target": -1.094
         }
@@ -185,7 +185,7 @@
       "fft_size": 2048,
       "sample_rate": 48000,
       "bin_hz": 23.4375,
-      "spectrum_floor_db": -37.878787878787875,
+      "spectrum_floor_db": -52.27272727272727,
       "band_hz": [
         80.0,
         16000.0
@@ -193,15 +193,15 @@
       "stats_default_band": {
         "peak_hz": 457.03,
         "level_db": -14.57,
-        "centroid_hz": 484.67,
-        "rms": 0.091602
+        "centroid_hz": 475.64,
+        "rms_db": -22.7
       },
       "harmonics": [
         {
           "harmonic": 1,
           "target_hz": 220.0,
           "strongest_bin_index": 9,
-          "strongest_bin_center_hz": 222.656,
+          "strongest_bin_label_hz": 222.656,
           "strongest_bin_db": -37.07,
           "offset_hz_from_target": 2.656
         },
@@ -209,7 +209,7 @@
           "harmonic": 2,
           "target_hz": 440.0,
           "strongest_bin_index": 19,
-          "strongest_bin_center_hz": 457.031,
+          "strongest_bin_label_hz": 457.031,
           "strongest_bin_db": -14.57,
           "offset_hz_from_target": 17.031
         },
@@ -217,7 +217,7 @@
           "harmonic": 3,
           "target_hz": 660.0,
           "strongest_bin_index": 28,
-          "strongest_bin_center_hz": 667.969,
+          "strongest_bin_label_hz": 667.969,
           "strongest_bin_db": -27.58,
           "offset_hz_from_target": 7.969
         },
@@ -225,7 +225,7 @@
           "harmonic": 4,
           "target_hz": 880.0,
           "strongest_bin_index": 37,
-          "strongest_bin_center_hz": 878.906,
+          "strongest_bin_label_hz": 878.906,
           "strongest_bin_db": -90.0,
           "offset_hz_from_target": -1.094
         }

@@ -1,0 +1,103 @@
+{
+  "verified_on": "2026-12-04",
+  "browser": "145.0.7632.6",
+  "host": "Local release build",
+  "method": "Actual UI imports/settings and downloads. Passive canvas fillRect observation records the app's original alpha values; no calculation or audio is replaced. Native calculations are identified separately.",
+  "source_sha256": {
+    "src/main.rs": "6fe245e59b6444611937af23856ad7ffa770b7dbd9e830aa465d1f629f50ed73",
+    "src/tools/range_gauge.rs": "9afe50b8fe68b12bcdc3bf5d12ce6ab8c9edd43f6b2452402f7ce0aeaa07e49d",
+    "src/tools/pitch_controls.rs": "36967a197969e98fc0037215925857a47201e4327764281f47554e5cc28f8c25",
+    "src/tools/vocal_isolation/pipeline.rs": "69d56814b0e75dede0593281c86d8986d750bfee489577c0aea0994dac7af8a1",
+    "static/vocal-isolation/engine.js": "fd76064b9e55319d117f38042e1688e5cc4eaa6e463298c9e6468b7e4bf0e0e9",
+    "static/vocal-isolation/worker.js": "fbf2f06a620d87a3787c24db1439ec88f8890e6fe1077307c61be09ebf68abbc"
+  },
+  "input_sha256": "2f54c72fa88ff4b64937eb56f1cede61e3f02c64498fed53f779da8a7001fbc7",
+  "decoded": [
+    {
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 263718
+    }
+  ],
+  "results": [
+    {
+      "chips": {
+        "SCORE": "96",
+        "LIVE": "\u2014",
+        "RANGE": "E4\u2013G4",
+        "VOICE": "Baritone"
+      },
+      "coverage_relative_from_actual_canvas_alpha": {
+        "60": 0.3916666666666667,
+        "64": 0.15000000000000002,
+        "67": 1.0
+      },
+      "native_score_unrounded": 96.497297297,
+      "native_csv": "gate-0-wide-native.csv",
+      "native_and_browser_score_range_coverage_match": true,
+      "condition": "gate-0-wide",
+      "range_gate_percent": 0,
+      "low_midi": 48,
+      "high_midi": 72
+    },
+    {
+      "chips": {
+        "SCORE": "96",
+        "LIVE": "\u2014",
+        "RANGE": "C4\u2013G4",
+        "VOICE": "Baritone"
+      },
+      "coverage_relative_from_actual_canvas_alpha": {
+        "60": 0.40163934426229514,
+        "64": 0.1557377049180328,
+        "67": 1.0
+      },
+      "native_score_unrounded": 96.263157895,
+      "native_csv": "gate-50-wide-native.csv",
+      "native_and_browser_score_range_coverage_match": true,
+      "condition": "gate-50-wide",
+      "range_gate_percent": 50,
+      "low_midi": 48,
+      "high_midi": 72
+    },
+    {
+      "chips": {
+        "SCORE": "96",
+        "LIVE": "\u2014",
+        "RANGE": "C4\u2013G4",
+        "VOICE": "Baritone"
+      },
+      "coverage_relative_from_actual_canvas_alpha": {
+        "60": 0.40163934426229514,
+        "64": 0.1557377049180328,
+        "67": 1.0
+      },
+      "native_score_unrounded": 96.263157895,
+      "native_csv": "gate-100-wide-native.csv",
+      "native_and_browser_score_range_coverage_match": true,
+      "condition": "gate-100-wide",
+      "range_gate_percent": 100,
+      "low_midi": 48,
+      "high_midi": 72
+    },
+    {
+      "chips": {
+        "SCORE": "90",
+        "LIVE": "\u2014",
+        "RANGE": "C4\u2013E4",
+        "VOICE": "Bass"
+      },
+      "coverage_relative_from_actual_canvas_alpha": {
+        "60": 1.0,
+        "64": 0.38775510204081637
+      },
+      "native_score_unrounded": 89.838235294,
+      "native_csv": "gate-50-narrow-native.csv",
+      "native_and_browser_score_range_coverage_match": true,
+      "condition": "gate-50-narrow",
+      "range_gate_percent": 50,
+      "low_midi": 60,
+      "high_midi": 65
+    }
+  ]
+}

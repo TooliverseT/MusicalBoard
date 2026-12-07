@@ -3,6 +3,7 @@ title: "How Browser-Based Pitch Detection Works — From Web Audio API to WebAss
 date: 05 May 2026
 tags: ["Vocal Pitch Monitor"]
 excerpt: "A look at how real-time pitch detection works in the browser, from Web Audio API to Rust and WebAssembly. Understanding the technology behind Vocal Pitch Monitor — which runs with nothing to install — helps you get more out of the tool."
+modified: 2026-12-04
 ---
 
 Open a browser tab, allow microphone access, and the moment you start singing, a note name and pitch graph appear on screen. No app installation required. How does that actually work? This post walks through the technology behind MusicalBoard's [Vocal Pitch Monitor](https://www.musicalboard.com/vocal-pitch-monitor/) — [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) and [WebAssembly](https://webassembly.org/) — step by step. By the end, you'll be able to answer practical questions like "why do I need to raise the sensitivity?" or "why does it track better in a quiet room?" on your own.
@@ -17,7 +18,7 @@ When you start singing, the browser goes through several steps to turn a microph
 4. **Pitch detection algorithm** — calculates the fundamental frequency from the waveform
 5. **MIDI number conversion and display** — maps the frequency to a note name (e.g. A4 = 440 Hz) and draws it on the graph
 
-The entire process happens inside your device without a single round-trip to a server. You can disconnect from the internet while the tab is open and pitch detection will keep working just fine.
+Pitch analysis runs locally; microphone audio is not uploaded for this calculation. The app, piano samples, and other assets still require loading, so this is not a guarantee that every feature works offline.
 
 <p class="mb-blog-image">
   <img src="/blog/assets/vocal_pitch_monitor/pitch_detection_flow.png" alt="Browser pitch detection signal flow — from microphone input to note name display">
@@ -59,9 +60,9 @@ Microphone → Web Audio AnalyserNode
                               pitch history → canvas graph
 ```
 
-## WebAssembly — near-native speed inside the browser
+## WebAssembly — compiled computation inside the browser
 
-You can absolutely write autocorrelation or FFT calculations in plain JavaScript and have them run. But if you want to use more sophisticated algorithms (YIN, MPM, etc.), track multiple frequencies at once, or make things run smoothly on lower-end devices, you need headroom.
+You can absolutely write autocorrelation or FFT calculations in plain JavaScript and have them run. Choosing Rust/WASM is an implementation choice; these algorithms can also be implemented in JavaScript. No comparative device benchmark is reported here.
 
 [WebAssembly (WASM)](https://webassembly.org/) is a binary format that runs code compiled from languages such as Rust inside the browser. MusicalBoard uses it to run its signal processing and UI code. Performance depends on the algorithm, browser, and device; there is no site benchmark here establishing a fixed speed advantage over JavaScript. If the graph lags, reduce other work in the tab and check on the device you actually practice with.
 
@@ -81,7 +82,7 @@ Changing Pitch gate **does not remove noise from the recording** or change input
 
 Looking at the pitch graph, the gap between C3 and C4 appears equal to the gap between C4 and C5. In actual frequency terms, C3 is around 130 Hz, C4 around 262 Hz, and C5 around 523 Hz — each octave doubles the frequency. The reason they look equal on screen is that the Y axis uses a **logarithmic scale**.
 
-An octave up is always exactly 2× the frequency. Human hearing also perceives pitch logarithmically, which is why a log-scale Y axis makes musical sense: every semitone takes up the same visual height, and note labels are distributed evenly. The conversion formula between MIDI number and Hz (`440 * 2^((midi-69)/12)`) is the direct mathematical expression of that relationship.
+An octave up is always exactly 2× the frequency. The graph expresses equal-tempered pitch ratios logarithmically: every semitone takes up the same visual height, and note labels are distributed evenly. The conversion formula between MIDI number and Hz (`440 * 2^((midi-69)/12)`) is the direct mathematical expression of that relationship.
 
 <p class="mb-blog-image">
   <img src="/blog/assets/vocal_pitch_monitor/log_scale_pitch_axis.png" alt="Linear scale vs. logarithmic scale pitch axis comparison">
@@ -95,7 +96,7 @@ An octave up is always exactly 2× the frequency. Human hearing also perceives p
 
 A bit of technical background goes a long way in getting better results out of the tool.
 
-**If dots on the graph are sparse or intermittent**, your sensitivity is probably too low, the microphone is too far away, or background noise is masking your signal just enough that the algorithm won't accept it as valid. Try nudging sensitivity up one step, or move a little closer to the mic.
+**If dots on the graph are sparse or intermittent**, possible causes include the gate, signal level, selected Low–High window, ambiguous periods, or background noise. Check the original sound before attributing gaps to your singing. Try nudging sensitivity up one step, or move a little closer to the mic.
 
 **Leaving “Other pitches” on** shows additional autocorrelation pitch candidates, with up to three candidates stored per slice. These can include octave or subharmonic ambiguities; they are not a direct measurement of separate harmonics or vocal resonances. Turn it off for a simpler main trace. Use Vocal Spectrum for frequency-band energy, and remember that a spectrum peak alone is not a measured formant.
 
@@ -107,7 +108,7 @@ A bit of technical background goes a long way in getting better results out of t
 
 [Vocal Pitch Monitor](https://www.musicalboard.com/vocal-pitch-monitor/) is the most direct place to see this whole technical stack in action. Start singing and your note name and pitch graph appear in real time; when you're done, you can play back the same timeline and review it. Settings like sensitivity and Y-axis range are saved automatically in your browser so they're waiting for you next time.
 
-If you want spectrum context alongside pitch information, [Vocal Spectrum](https://www.musicalboard.com/audio-spectrum-analyzer/) shares the same microphone pipeline and opens in the same interface. It is especially useful for reading harmonic balance, register-shift patterns, sibilance peaks, and breath-noise bands while you monitor pitch separately in the graph. For scale practice you can run [Vocal Scales](https://www.musicalboard.com/vocal-scales/) alongside it, and [Virtual Piano](https://www.musicalboard.com/virtual-piano/) is there when you need to find a reference pitch.
+If you want spectrum context alongside pitch information, [Vocal Spectrum](https://www.musicalboard.com/audio-spectrum-analyzer/) shares the same microphone pipeline and opens in the same interface. It shows frequency-band energy while you monitor estimated pitch separately. Vowel, level, room, and microphone processing affect that display; it does not diagnose registers, formants, or breath support. For scale practice you can run [Vocal Scales](https://www.musicalboard.com/vocal-scales/) alongside it, and [Virtual Piano](https://www.musicalboard.com/virtual-piano/) is there when you need to find a reference pitch.
 
 Technically it's a lot of moving parts. From where you're sitting, it's just one browser tab.
 
