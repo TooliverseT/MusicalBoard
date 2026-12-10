@@ -1,0 +1,203 @@
+{
+  "sample_rate": 44100,
+  "frame_samples": 2048,
+  "hop_samples": 1103,
+  "format": "mono PCM16 WAV",
+  "nominal_peak": 0.08,
+  "files": [
+    {
+      "case_id": "short-notes-aligned",
+      "file": "short-notes-aligned.wav",
+      "wav_sha256": "64ba6a47354dc9f1da104808b04068c1751e0001a348133fb55ffb1c1d12d31b",
+      "samples": 209570,
+      "segments": [
+        {
+          "segment": "10 ms",
+          "start_sample": 22060,
+          "end_sample_exclusive": 22501,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "20 ms",
+          "start_sample": 49635,
+          "end_sample_exclusive": 50517,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "30 ms",
+          "start_sample": 77210,
+          "end_sample_exclusive": 78533,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "45 ms",
+          "start_sample": 104785,
+          "end_sample_exclusive": 106769,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "60 ms",
+          "start_sample": 132360,
+          "end_sample_exclusive": 135006,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "90 ms",
+          "start_sample": 159935,
+          "end_sample_exclusive": 163904,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "160 ms",
+          "start_sample": 187510,
+          "end_sample_exclusive": 194566,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        }
+      ]
+    },
+    {
+      "case_id": "short-notes-offset",
+      "file": "short-notes-offset.wav",
+      "wav_sha256": "e7a4bcf7b6e45b17747edcab5b9c71858c22d8b8726524f97c070542a763ea8d",
+      "samples": 209570,
+      "segments": [
+        {
+          "segment": "10 ms",
+          "start_sample": 22611,
+          "end_sample_exclusive": 23052,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "20 ms",
+          "start_sample": 50186,
+          "end_sample_exclusive": 51068,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "30 ms",
+          "start_sample": 77761,
+          "end_sample_exclusive": 79084,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "45 ms",
+          "start_sample": 105336,
+          "end_sample_exclusive": 107320,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "60 ms",
+          "start_sample": 132911,
+          "end_sample_exclusive": 135557,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "90 ms",
+          "start_sample": 160486,
+          "end_sample_exclusive": 164455,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "160 ms",
+          "start_sample": 188061,
+          "end_sample_exclusive": 195117,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        }
+      ]
+    },
+    {
+      "case_id": "pitch-step",
+      "file": "pitch-step.wav",
+      "wav_sha256": "b1a31563196655733502ae52b19a0c8b2b374bee21e46c20116888f5afaa5fd2",
+      "samples": 132300,
+      "segments": [
+        {
+          "segment": "A3 hold",
+          "start_sample": 11025,
+          "end_sample_exclusive": 55125,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "E4 hold",
+          "start_sample": 55125,
+          "end_sample_exclusive": 116865,
+          "start_hz": 329.6275569128699,
+          "end_hz": 329.6275569128699
+        }
+      ]
+    },
+    {
+      "case_id": "slide-100ms",
+      "file": "slide-100ms.wav",
+      "wav_sha256": "a6e7f6776f03266499e362d00230e5bb4440e7ab368e3c7035e58323db44378b",
+      "samples": 132300,
+      "segments": [
+        {
+          "segment": "A3 hold",
+          "start_sample": 11025,
+          "end_sample_exclusive": 55125,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "A3 to E4 slide",
+          "start_sample": 55125,
+          "end_sample_exclusive": 59535,
+          "start_hz": 220.0,
+          "end_hz": 329.6275569128699
+        },
+        {
+          "segment": "E4 hold",
+          "start_sample": 59535,
+          "end_sample_exclusive": 116865,
+          "start_hz": 329.6275569128699,
+          "end_hz": 329.6275569128699
+        }
+      ]
+    },
+    {
+      "case_id": "slide-500ms",
+      "file": "slide-500ms.wav",
+      "wav_sha256": "4ae1b0d701e3dd8422161dd781e509775921dd1cd86a6249003cd50c370347ec",
+      "samples": 132300,
+      "segments": [
+        {
+          "segment": "A3 hold",
+          "start_sample": 11025,
+          "end_sample_exclusive": 55125,
+          "start_hz": 220.0,
+          "end_hz": 220.0
+        },
+        {
+          "segment": "A3 to E4 slide",
+          "start_sample": 55125,
+          "end_sample_exclusive": 77175,
+          "start_hz": 220.0,
+          "end_hz": 329.6275569128699
+        },
+        {
+          "segment": "E4 hold",
+          "start_sample": 77175,
+          "end_sample_exclusive": 116865,
+          "start_hz": 329.6275569128699,
+          "end_hz": 329.6275569128699
+        }
+      ]
+    }
+  ]
+}
