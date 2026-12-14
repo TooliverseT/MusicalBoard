@@ -141,4 +141,6 @@ For your own phrase, keep the microphone, distance, input level, and settings co
 
 These results apply to imported synthetic files. Live microphone capture also uses level-dependent acceptance and may involve browser noise suppression and automatic gain control. Real voices add harmonics, vowels, breath, consonants, and room reflections. Browsers can also [resample decoded audio to the AudioContext sample rate](https://developer.mozilla.org/en-US/docs/Web/API/BaseAudioContext/decodeAudioData); record that rate before comparing with these 44.1 kHz results.
 
+To hear how the graph responds to a sung scale, compare the clean recording and two noisy versions in the [same vocal take experiment](/blog/2026-12-14-vocal-pitch-background-noise-same-take/).
+
 If your trace looks a clean octave away, the [220-to-440 Hz octave-error comparison](/blog/2026-11-11-pitch-detection-octave-error-220-440/) explores another source of wrong candidates. For this noise test, the useful lesson is concrete: **a steady trace, a complete trace, and a trace near the intended note are three separate observations**. Check which one you have before using the graph to guide a change in your singing.

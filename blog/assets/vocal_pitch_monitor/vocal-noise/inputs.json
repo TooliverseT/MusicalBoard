@@ -1,0 +1,49 @@
+{
+  "source_doi": "https://doi.org/10.5281/zenodo.1193957",
+  "source_member": "FULL/female9/scales/straight/f9_scales_straight_a.wav",
+  "source_license": "CC BY 4.0",
+  "reference_wav_sha256": "75f30dab299d09b8e40711f9295d2ac54273ca4045ea3d93a4c05a631563a5e2",
+  "reference_edits": "Use one channel of the identical stereo pair in the saved 7-second reference. Preserve all vocal samples across comparisons before PCM rounding.",
+  "wav_format": "44.1 kHz mono PCM16",
+  "active_samples": [
+    22050,
+    286650
+  ],
+  "sample_rate": 44100,
+  "vocal_rms": 0.07058207042595828,
+  "noise": {
+    "seed": 20261214,
+    "fft_upper_hz_before_fade": 1000,
+    "edge_fade_seconds": 0.02
+  },
+  "snr_definition": "20 log10(vocal RMS / added-noise RMS) over the six-second excerpt before rounding. No per-file normalization.",
+  "files": [
+    {
+      "case_id": "vocal-clean",
+      "file": "vocal-clean.wav",
+      "wav_sha256": "e472b8a0462c73c415853ebe04bc5fb3d573ac802948531e180ea58cadd9ddb9",
+      "samples": 308700,
+      "snr_db": null,
+      "noise_rms": 0.0,
+      "peak_dbfs_before_rounding": -11.05687724071182
+    },
+    {
+      "case_id": "vocal-noise-10db-snr",
+      "file": "vocal-noise-10db-snr.wav",
+      "wav_sha256": "b303ade16455c5a1f7019eb12820bb8da962c6267e76265f324f77e65280716d",
+      "samples": 308700,
+      "snr_db": 10,
+      "noise_rms": 0.02232001045164391,
+      "peak_dbfs_before_rounding": -9.544163017062578
+    },
+    {
+      "case_id": "vocal-noise-0db-snr",
+      "file": "vocal-noise-0db-snr.wav",
+      "wav_sha256": "5cd26fc6d3652356b360d081897e7785e03bdc52d217104ae65e2242be543567",
+      "samples": 308700,
+      "snr_db": 0,
+      "noise_rms": 0.07058207042595828,
+      "peak_dbfs_before_rounding": -6.28085871282004
+    }
+  ]
+}

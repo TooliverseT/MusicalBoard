@@ -1,0 +1,66 @@
+{
+  "metric": "Detector agreement against the clean file at Pitch gate 50%. No manually annotated fundamental frequency.",
+  "tolerance_cents": 50,
+  "frame_samples": 2048,
+  "hop_samples": 1103,
+  "sample_rate": 44100,
+  "display_midi_range": [
+    21,
+    108
+  ],
+  "baseline_gate_percent": 50,
+  "active_frames": 239,
+  "reference_frames": 239,
+  "native_frames_sha256": "39eb92a1815d92b228939c7eb79991d00feff09b6f708dcab90aae9b4a6f2045",
+  "runner_sha256": "8a48857547fd0df77778ee5264e5e2498fc4f3a81dbe8a54c8c407bb72bfe96e",
+  "results": [
+    {
+      "case_id": "vocal-clean",
+      "gate_percent": 50,
+      "within_50_cents": 239,
+      "outside_50_cents": 0,
+      "no_main_dot": 0,
+      "main_dots_outside_reference_in_excerpt": 0
+    },
+    {
+      "case_id": "vocal-clean",
+      "gate_percent": 100,
+      "within_50_cents": 239,
+      "outside_50_cents": 0,
+      "no_main_dot": 0,
+      "main_dots_outside_reference_in_excerpt": 0
+    },
+    {
+      "case_id": "vocal-noise-10db-snr",
+      "gate_percent": 50,
+      "within_50_cents": 195,
+      "outside_50_cents": 9,
+      "no_main_dot": 35,
+      "main_dots_outside_reference_in_excerpt": 0
+    },
+    {
+      "case_id": "vocal-noise-10db-snr",
+      "gate_percent": 100,
+      "within_50_cents": 198,
+      "outside_50_cents": 41,
+      "no_main_dot": 0,
+      "main_dots_outside_reference_in_excerpt": 0
+    },
+    {
+      "case_id": "vocal-noise-0db-snr",
+      "gate_percent": 50,
+      "within_50_cents": 81,
+      "outside_50_cents": 56,
+      "no_main_dot": 102,
+      "main_dots_outside_reference_in_excerpt": 0
+    },
+    {
+      "case_id": "vocal-noise-0db-snr",
+      "gate_percent": 100,
+      "within_50_cents": 95,
+      "outside_50_cents": 144,
+      "no_main_dot": 0,
+      "main_dots_outside_reference_in_excerpt": 0
+    }
+  ]
+}
